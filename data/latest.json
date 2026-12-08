@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:50:33.320516+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T09:30:50.575121+00:00",
   "sources_ok": [
     "hn",
     "ph",
@@ -10,34 +10,36 @@
   "notes": {
     "ph": [
       "no PH_DEV_TOKEN, falling back to html scraping",
-      "FAIL https://www.producthunt.com/leaderboard/daily/2026/12/06 :: GET failed after 3 tries: https://www.producthunt.com/leaderboard/daily/2026/12/06 :: HTTP Error 403: Forbidden",
+      "FAIL https://www.producthunt.com/leaderboard/daily/2026/12/08 :: GET failed after 3 tries: https://www.producthunt.com/leaderboard/daily/2026/12/08 :: HTTP Error 403: Forbidden",
       "FAIL https://www.producthunt.com/ :: GET failed after 3 tries: https://www.producthunt.com/ :: HTTP Error 403: Forbidden",
-      "OK https://www.producthunt.com/feed (+0, 44119 bytes)"
+      "OK https://www.producthunt.com/feed (+0, 43995 bytes)"
     ],
     "civitai": [
-      "api items: 100, items with meta: 77, items with prompt: 68, flux matched: 2",
+      "api items: 100, items with meta: 73, items with prompt: 66, flux matched: 0",
       "skipped for nsfw level: 0",
       "first item keys: baseModel, browsingLevel, createdAt, hash, height, id, meta, modelVersionIds, nsfw, nsfwLevel, postId, stats, thumbnail, type, url, username, width",
-      "top models: unknown(31), krea2TurboOfficialComfy_krea2RawInt8Convrot(5), Krea 2(4), kromaKrea2_opd(3), mossImage_sft_pruned_int8(3), Krea2Turbo.safetensors(3), krea2Turbo_v10(3), Krea2/Krea_2_Turbo_Official_Comfy-Org_Checkpoints_-Krea2-_-_krea2_turbo_int8_convrot.safetensors(2)"
+      "top models: unknown(29), krea2Turbo_v10.safetensors(5), Kreamania_v9_mxfp8(4), krea2Turbo_v10(4), krea2_turbo_fp8_scaled(4), hyphoria_krea2_int8_convrot(3), krea2TurboOfficialComfy_krea2TurboFp8(2), kromaKrea2_opd(2)"
     ]
   },
   "data": {
     "show_hn": [
       {
-        "id": "50778122",
-        "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-        "url": "https://d20bench.com",
-        "hn_url": "https://news.ycombinator.com/item?id=50778122",
-        "domain": "d20bench.com",
-        "points": 33,
-        "comments": 2,
-        "created_at": "2026-12-05T21:38:56Z",
-        "story_text": "",
+        "id": "50802246",
+        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "hn_url": "https://news.ycombinator.com/item?id=50802246",
+        "domain": "getfrostbyte.dev",
+        "points": 41,
+        "comments": 25,
+        "created_at": "2026-12-07T23:38:36Z",
+        "story_text": "Hi HN! I&#x27;m Thomas. I&#x27;ve been triyng to build and plan apps since I was 13 (I&#x27;m 22 now). I&#x27;ve tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I&#x27;ve been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan&#x2F;vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn&#x27;t easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from ",
         "ai_keywords": [
-          "llm"
+          "agent",
+          "claude",
+          "vision"
         ],
         "platform_smell": [],
-        "ai_score": 1
+        "ai_score": 3
       },
       {
         "id": "50785564",
@@ -45,8 +47,8 @@
         "url": "https://opsh.dev/",
         "hn_url": "https://news.ycombinator.com/item?id=50785564",
         "domain": "opsh.dev",
-        "points": 30,
-        "comments": 17,
+        "points": 33,
+        "comments": 21,
         "created_at": "2026-12-06T17:20:26Z",
         "story_text": "",
         "ai_keywords": [
@@ -57,61 +59,13 @@
         "ai_score": 2
       },
       {
-        "id": "50771404",
-        "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
-        "url": "https://gitvolt.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50771404",
-        "domain": "gitvolt.com",
-        "points": 21,
-        "comments": 0,
-        "created_at": "2026-12-05T08:17:20Z",
-        "story_text": "Release notes with performance numbers: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;GitVoltApp&#x2F;gitvolt&#x2F;releases&#x2F;tag&#x2F;v2.0.0\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;GitVoltApp&#x2F;gitvolt&#x2F;releases&#x2F;tag&#x2F;v2.0.0</a> For the past couple months, I&#x27;ve been building GitVolt. I obviously built it as a replacement for GitKraken, which I had been using for a whole 10 years. I&#x27;ve always loved GitKraken, but I got to the point that it was a bottleneck in my day-to-day work, and I haven&#x27;t seen it improve the features I really care about. Yes, I made heavy use of AI to build it, almost entirely using Opus 5.5, but I&#x27;ve spent _a ton_ of time carefully designing and iterating on the UX, features, and feel. My initial version was built with taur",
-        "ai_keywords": [
-          "ai"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
-      },
-      {
-        "id": "50778562",
-        "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
-        "url": "https://github.com/nichochar/ari",
-        "hn_url": "https://news.ycombinator.com/item?id=50778562",
-        "domain": "github.com",
-        "points": 9,
-        "comments": 3,
-        "created_at": "2026-12-05T22:26:13Z",
-        "story_text": "",
-        "ai_keywords": [
-          "ai"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
-      },
-      {
-        "id": "50771276",
-        "title": "Show HN: ChainYourMac – a scrolling window manager for macOS",
-        "url": "https://chainyourmac.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50771276",
-        "domain": "chainyourmac.com",
-        "points": 8,
-        "comments": 4,
-        "created_at": "2026-12-05T07:53:41Z",
-        "story_text": "Windows live on a horizontal strip; you scroll through them with a trackpad, the keyboard, or now a mouse drag. The engine is built in Rust. Most of the work was fighting macOS. Accessibility is the only public way to move other apps&#x27; windows, and macOS clamps, retiles and re-sends move notifications, so a naive layout loop fights itself. It needed a spring animation fed by the display refresh timer, and a lot of per-app workarounds (apps that refuse sizes, apps that report their position late, tabs, dialogs, Spaces). It idles at about 0.1% CPU. Paid, one-time. Happy to go deep on the internals.",
-        "ai_keywords": [
-          "rag"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
-      },
-      {
         "id": "50788153",
         "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
         "url": "https://github.com/velocityzen/Plays",
         "hn_url": "https://news.ycombinator.com/item?id=50788153",
         "domain": "github.com",
-        "points": 8,
-        "comments": 0,
+        "points": 17,
+        "comments": 3,
         "created_at": "2026-12-06T21:46:30Z",
         "story_text": "Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors. - Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 20) correctly; EDR on macOS, tone mapped elsewhere - Takes screenshots with correct colors - Casts to Chromecast, Google TV, Apple TV, DLNA, with HDR passthrough or SDR conversion - Plays many files or streams side by side, each in its own block with its own audio output - `plays` CLI with JSON output, plus Lua scripting - Hardware decoding: VideoToolbox, VA-API, NVDEC, VDPAU. Built on gpui (Zed&#x27;s UI framework) The blocks layout and Lua scripting were inspired by Rex, Superlogical&#x27;s terminal multiplexer (<a href=\"https:&#x2F;&#x2F;www.superlogical.c",
         "ai_keywords": [
@@ -122,12 +76,28 @@
         "ai_score": 2
       },
       {
+        "id": "50792846",
+        "title": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+        "url": "https://contextwaise.com",
+        "hn_url": "https://news.ycombinator.com/item?id=50792846",
+        "domain": "contextwaise.com",
+        "points": 9,
+        "comments": 5,
+        "created_at": "2026-12-07T08:46:54Z",
+        "story_text": "",
+        "ai_keywords": [
+          "agent"
+        ],
+        "platform_smell": [],
+        "ai_score": 1
+      },
+      {
         "id": "50784377",
         "title": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
         "url": "https://thomask.github.io/WaveformQL/",
         "hn_url": "https://news.ycombinator.com/item?id=50784377",
         "domain": "thomask.github.io",
-        "points": 7,
+        "points": 8,
         "comments": 1,
         "created_at": "2026-12-06T15:07:30Z",
         "story_text": "Hey HN! WaveformQL is a drop-in replacement for Finder&#x27;s Quick Look preview for audio files. It has a soundcloud-style wafeform preview (for finding breaks) and shows a spectrogram (for finding transcodes). Next to that, it allows converting between lossless formats. The preview extension is sandboxed and can only read the file you&#x27;re previewing, so it can&#x27;t write a converted copy next to it. Conversion runs in a small XPC service embedded in the extension. Only the extension can reach it: there&#x27;s no URL scheme and no launch rights. It&#x27;s about 2,200 lines of Swift on Apple&#x27;s frameworks, with no dependencies, built by Claude with swiftc. Free, GPL-3.0, macOS 14 or later, Apple silicon and Intel. It isn&#x27;t notarized because I don&#x27;t pay for the Apple Dev",
@@ -138,17 +108,51 @@
         "ai_score": 1
       },
       {
-        "id": "50771191",
-        "title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU",
-        "url": "https://www.tomhutman.nl/sdf-world/",
-        "hn_url": "https://news.ycombinator.com/item?id=50771191",
-        "domain": "tomhutman.nl",
+        "id": "50788315",
+        "title": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
+        "url": "https://stass.github.io/webcadr/",
+        "hn_url": "https://news.ycombinator.com/item?id=50788315",
+        "domain": "stass.github.io",
+        "points": 7,
+        "comments": 2,
+        "created_at": "2026-12-06T22:04:38Z",
+        "story_text": "MIT Lisp Machines were highly innovative personal workstations from 70s-80s that ran system software written in Lisp. These computers were used to pioneer early opensource work like Emacs text editor, but are largely unknown.  So I wanted to bring an easy way for people to experience their magic. The machines themselves were microcoded, also in LISP. webcadr emululates the LISP machine on microcode level and runs the original system SW.  Both the microcode and emulator gets compiled into WASM and runs fully in browser for speed.  On macbook, it gets up to 10x of the speed of the original machine. All on-disk changes are stored into a local OPFS-backed storage, so everything you change gets preserved and the machine gets resumed from the saved state when you come back. There is also an uplo",
+        "ai_keywords": [
+          "rag"
+        ],
+        "platform_smell": [
+          "everything"
+        ],
+        "ai_score": 1
+      },
+      {
+        "id": "50789370",
+        "title": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
+        "url": "https://github.com/tksuns12/maac",
+        "hn_url": "https://news.ycombinator.com/item?id=50789370",
+        "domain": "github.com",
         "points": 7,
         "comments": 0,
-        "created_at": "2026-12-05T07:36:11Z",
-        "story_text": "Hey HN, over the past couple of weeks I’ve been playing with this engine for playable SDF worlds. Code is here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;ath92&#x2F;sdf-world\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;ath92&#x2F;sdf-world</a>.  Heavily inspired by Mike Turitzin’s video on making SDFs fast: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=il-TXbn5iMA\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=il-TXbn5iMA</a>",
+        "created_at": "2026-12-07T00:20:31Z",
+        "story_text": "",
         "ai_keywords": [
-          "video"
+          "ai"
+        ],
+        "platform_smell": [],
+        "ai_score": 1
+      },
+      {
+        "id": "50796763",
+        "title": "Show HN: Photon – a tiny open-weights model that flags log anomalies on a CPU",
+        "url": "https://superlog.sh/blog/introducing-photon",
+        "hn_url": "https://news.ycombinator.com/item?id=50796763",
+        "domain": "superlog.sh",
+        "points": 6,
+        "comments": 3,
+        "created_at": "2026-12-07T15:58:09Z",
+        "story_text": "",
+        "ai_keywords": [
+          "model"
         ],
         "platform_smell": [],
         "ai_score": 1
@@ -170,6 +174,59 @@
         "ai_score": 1
       },
       {
+        "id": "50801595",
+        "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+        "url": "https://github.com/EveningStudy/verre",
+        "hn_url": "https://news.ycombinator.com/item?id=50801595",
+        "domain": "github.com",
+        "points": 6,
+        "comments": 2,
+        "created_at": "2026-12-07T22:29:54Z",
+        "story_text": "Hi everyone. I have several coding agents on my computer (Claude Code, Codex, Devin, Kiro, Antigravity, etc.), and switching between them got really annoying. I don&#x27;t really like tools that proxy your account out and put it into their own custom agent framework. I always feel that each vendor&#x27;s official harness is probably the best for their own models, and switching to an external wrapper just feels uncomfortable. Plus Antigravity bans accounts for proxying anyway (which is honestly the main reason). At first I wanted to use T3 Code, since it doesn&#x27;t do that. But: 1. I don&#x27;t really like heavy Electron + Node apps like that. 2. It injects several of its own orchestration instructions, browser tool prompts, runtime notes, and MCPs, and has no switch to turn them off. I a",
+        "ai_keywords": [
+          "agent",
+          "claude",
+          "model",
+          "prompt"
+        ],
+        "platform_smell": [],
+        "ai_score": 4
+      },
+      {
+        "id": "50795151",
+        "title": "Show HN: Wsr – an agent edits model weights, and a judge decides if it ships",
+        "url": "https://github.com/ayushh0110/Weight-Space-Repair",
+        "hn_url": "https://news.ycombinator.com/item?id=50795151",
+        "domain": "github.com",
+        "points": 6,
+        "comments": 1,
+        "created_at": "2026-12-07T13:44:20Z",
+        "story_text": "",
+        "ai_keywords": [
+          "agent",
+          "model"
+        ],
+        "platform_smell": [],
+        "ai_score": 2
+      },
+      {
+        "id": "50787218",
+        "title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+        "url": "https://broodagent.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50787218",
+        "domain": "broodagent.com",
+        "points": 6,
+        "comments": 1,
+        "created_at": "2026-12-06T20:11:18Z",
+        "story_text": "Hey all, I just open sourced a TUI harness I&#x27;ve been using as a daily driver for the last few months named Brood Agent. It&#x27;s a code-mode RLM harness built on Elixir, in which agents use a single tool (`elixir_repl`) to do all of their work. The code is MIT licensed and available here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;dextermiguel&#x2F;brood\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;dextermiguel&#x2F;brood</a> I&#x27;ve been intrigued by the concept of RLM and I wanted a harness that could both prove out the idea and use a variety of different models to experiment with agentic workflows where agents claim dedicated lanes of expertise. So I built Brood Agent. All tool calls inside of the harness run inside of isolated Elixir REPLs, and those REPLs run inside of a ",
+        "ai_keywords": [
+          "agent",
+          "model"
+        ],
+        "platform_smell": [],
+        "ai_score": 2
+      },
+      {
         "id": "50782562",
         "title": "Show HN: Pocket Tools – 63 PDF, image and dev tools that never upload your files",
         "url": "https://pockettools.in/home/",
@@ -186,117 +243,163 @@
         "ai_score": 1
       },
       {
-        "id": "50776387",
-        "title": "Show HN: 3,700 AI UGC reactions for TikTok and Instagram to promote your app",
-        "url": "https://www.ugcreactionvideos.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50776387",
-        "domain": "ugcreactionvideos.com",
-        "points": 6,
+        "id": "50797080",
+        "title": "Show HN: I turned Qwen into an interactive voice agent",
+        "url": "https://github.com/speakrail/speakrail",
+        "hn_url": "https://news.ycombinator.com/item?id=50797080",
+        "domain": "github.com",
+        "points": 5,
+        "comments": 5,
+        "created_at": "2026-12-07T16:24:40Z",
+        "story_text": "Hello HN! I wanted to create a local voice agent that can be both interactive and useful, and this is what I got. In the demo video in the README you can see Qwen4-35B-A3B UD-Q4_K_XL running on Strata (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;niko1221&#x2F;strata\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;niko1221&#x2F;strata</a>) with speech-to-text and text-to-speech models on a single RTX 4090. The model is not tuned in any way, so its coding performance is exactly the same as with the stock Q4_K_XL model with the same prompts and settings. How it works: - I used my tune of Voxtral Realtime to make it work faster and have it output turn ends. - I took the Qwen4-35B-A3B model and prompted it to take action on each turn end: either Speak, Listen or Task. Such a single-word decisi",
+        "ai_keywords": [
+          "agent",
+          "model",
+          "prompt",
+          "speech",
+          "video",
+          "voice"
+        ],
+        "platform_smell": [],
+        "ai_score": 6
+      },
+      {
+        "id": "50798431",
+        "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+        "url": "https://theoma.ai",
+        "hn_url": "https://news.ycombinator.com/item?id=50798431",
+        "domain": "theoma.ai",
+        "points": 5,
+        "comments": 2,
+        "created_at": "2026-12-07T18:15:39Z",
+        "story_text": "Currently, most of the tools are build around single person and we as humans&#x2F;organisation operates as a team. And, that is one of the single biggest reason for ineffectiveness of AI agents. We at Theoma, tried solving it by bringing agents to the channels of the Workspace. Entire team can operate and interact with the agent in the channel or in Silos(over DM). Also, can get feedback directly from fellow reviewers or seniors. It is super helpful for small team who are just starting up. Get onboarded on the workspace, spin-up new custom agents for all the trivial tasks or bring external agents like Grokbot or dots. Agents remembers what was discussed in the channel, and the task assigned. It starts or stops automatically when the task gets completed or any decision has to be taken. Toda",
+        "ai_keywords": [
+          "agent",
+          "ai",
+          "automat"
+        ],
+        "platform_smell": [
+          "workspace"
+        ],
+        "ai_score": 3
+      },
+      {
+        "id": "50802843",
+        "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+        "url": "https://mouthfle.hahamoment.dev/",
+        "hn_url": "https://news.ycombinator.com/item?id=50802843",
+        "domain": "mouthfle.hahamoment.dev",
+        "points": 5,
         "comments": 0,
-        "created_at": "2026-12-05T18:34:40Z",
-        "story_text": "",
+        "created_at": "2026-12-08T00:49:25Z",
+        "story_text": "I&#x27;ve been enjoying recordings of generated voice and video losing the thread on prompts like &quot;say 100 a&#x27;s&quot; [1], so I built a little daily game where you have to guess how to spell a randomized string voiced by TTS. The model backing it is Ming 3 [2], which I prompted to be completely confident about its pronunciation (ie, avoid spelling letters). Of the sample runs, the voice saying &quot;Ftyegatwy&quot; sounded best, so I cloned it for consistency in the rest. The words aren&#x27;t fully random. They roughly alternate between consonants and vowels, again to avoid the TTS falling back to just reading letters. Though part of me wants to drop that restriction and let the unhingedness run free. Claude, of course, made all the code very easy. Most of my work was listening t",
         "ai_keywords": [
           "ai",
-          "video"
+          "claude",
+          "generat",
+          "model",
+          "prompt",
+          "video",
+          "voice"
         ],
         "platform_smell": [],
-        "ai_score": 2
+        "ai_score": 7
       },
       {
-        "id": "50778093",
-        "title": "Show HN: Kapelle – Terminal chat room for your agents",
-        "url": "https://github.com/EdwardLiuyc/kapelle",
-        "hn_url": "https://news.ycombinator.com/item?id=50778093",
-        "domain": "github.com",
-        "points": 5,
+        "id": "50798613",
+        "title": "Show HN: Kineviz, AI powered link analysis for investigations",
+        "url": "https://kineviz.com/investigations",
+        "hn_url": "https://news.ycombinator.com/item?id=50798613",
+        "domain": "kineviz.com",
+        "points": 4,
         "comments": 3,
-        "created_at": "2026-12-05T21:36:27Z",
-        "story_text": "Hey HN, I believe many of you feel the same as I did for the last months to 1&#x2F;2 years. I haven&#x27;t been this tired because I have to switch among tens of terminals to talk to agents. Read and loop myself in again for every agent&#x27;s context. So exhausting.\nSo I built Kapelle to: 1. Talk to all my agents in one terminal, just as a chat room 2. Let them talk to each other for code reviewing, loop steps and all 3. Only ping me when there is an important decision to make 4. Keep using different harnesses (pi, claude) and so on It&#x27;s available on github &amp; npm. Feel free to leave comments after trying it.",
-        "ai_keywords": [
-          "agent",
-          "claude"
-        ],
-        "platform_smell": [],
-        "ai_score": 2
-      },
-      {
-        "id": "50787218",
-        "title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
-        "url": "https://broodagent.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50787218",
-        "domain": "broodagent.com",
-        "points": 5,
-        "comments": 1,
-        "created_at": "2026-12-06T20:11:18Z",
-        "story_text": "Hey all, I just open sourced a TUI harness I&#x27;ve been using as a daily driver for the last few months named Brood Agent. It&#x27;s a code-mode RLM harness built on Elixir, in which agents use a single tool (`elixir_repl`) to do all of their work. The code is MIT licensed and available here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;dextermiguel&#x2F;brood\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;dextermiguel&#x2F;brood</a> I&#x27;ve been intrigued by the concept of RLM and I wanted a harness that could both prove out the idea and use a variety of different models to experiment with agentic workflows where agents claim dedicated lanes of expertise. So I built Brood Agent. All tool calls inside of the harness run inside of isolated Elixir REPLs, and those REPLs run inside of a ",
-        "ai_keywords": [
-          "agent",
-          "model"
-        ],
-        "platform_smell": [],
-        "ai_score": 2
-      },
-      {
-        "id": "50773801",
-        "title": "Show HN: Vibe code a pelican riding your city",
-        "url": "https://advent-of-slop.quesma.com/day/5/",
-        "hn_url": "https://news.ycombinator.com/item?id=50773801",
-        "domain": "advent-of-slop.quesma.com",
-        "points": 5,
-        "comments": 1,
-        "created_at": "2026-12-05T14:15:06Z",
-        "story_text": "Are LLMs really pelicanmaxxed? Find it out! We run with vibe-coding advent calendar. For Day 5 is it to create a pelican riding a bike through you city (if you prefer, it can be reindeer on an unicycle). If you are a seasoned vibe-coder, there is a challenge of using a local model, or one&#x27;s own harness. Or at least a model &amp; harness you don&#x27;t typically use, to see its strengths, and shortcomings.",
-        "ai_keywords": [
-          "llm",
-          "model"
-        ],
-        "platform_smell": [],
-        "ai_score": 2
-      },
-      {
-        "id": "50789370",
-        "title": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
-        "url": "https://github.com/tksuns12/maac",
-        "hn_url": "https://news.ycombinator.com/item?id=50789370",
-        "domain": "github.com",
-        "points": 5,
-        "comments": 0,
-        "created_at": "2026-12-07T00:20:31Z",
-        "story_text": "",
+        "created_at": "2026-12-07T18:29:19Z",
+        "story_text": "I work on Kineviz, a graph tool for investigators. You put a name, email, or phone number on a canvas, pull in related data, and trace the connections. The graph keeps the source for each link, so someone else can verify it. Every project has a built-in graph database and canvas for doing link analysis &#x2F; knowledge graph quickly. Basically an all-in-one IDE for graph.",
         "ai_keywords": [
           "ai"
         ],
-        "platform_smell": [],
+        "platform_smell": [
+          "all-in-one"
+        ],
         "ai_score": 1
       },
       {
-        "id": "50781239",
-        "title": "Show HN: Image to Excel – Layout-aware table photos and scanned PDFs to .xlsx",
-        "url": "https://imagetoexcel.io/",
-        "hn_url": "https://news.ycombinator.com/item?id=50781239",
-        "domain": "imagetoexcel.io",
+        "id": "50796957",
+        "title": "Show HN: A physically modeled pipe organ with raytraced cathedral acoustics",
+        "url": "https://grandchoeur.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50796957",
+        "domain": "grandchoeur.com",
         "points": 4,
-        "comments": 4,
-        "created_at": "2026-12-06T05:26:20Z",
-        "story_text": "",
+        "comments": 3,
+        "created_at": "2026-12-07T16:15:03Z",
+        "story_text": "I&#x27;ve always been fascinated by the acoustics in cathedrals, and also by organs. I was inspired by the raytraced sound in Arc Raiders to see if I could duplicate the effect, and with the recent physically modeled instruments coming out of Fable and Neon decided to synthesize the wind instrument from scratch instead of from patches. The result is really fascinating and gorgeous, and to my ear indistinguishable from a sampled organ and even some live recordings. Perhaps the only thing missing is the heavy breathing of the organist the sound engineer couldn&#x27;t strip out.",
         "ai_keywords": [
-          "image"
+          "model"
         ],
         "platform_smell": [],
         "ai_score": 1
       },
       {
-        "id": "50782041",
-        "title": "Show HN: I have $200 Claude API credits",
-        "url": "https://www.5year.art/wall/",
-        "hn_url": "https://news.ycombinator.com/item?id=50782041",
-        "domain": "5year.art",
+        "id": "50797250",
+        "title": "Show HN: A safer way to let agents audit your Redis/Valkey",
+        "url": "https://github.com/dragonflydb/redis-audit-skill",
+        "hn_url": "https://news.ycombinator.com/item?id=50797250",
+        "domain": "github.com",
         "points": 4,
-        "comments": 3,
-        "created_at": "2026-12-06T08:28:11Z",
+        "comments": 2,
+        "created_at": "2026-12-07T16:38:35Z",
+        "story_text": "A skill file to run robust audits of your redis clusters.",
+        "ai_keywords": [
+          "agent",
+          "rag"
+        ],
+        "platform_smell": [],
+        "ai_score": 2
+      },
+      {
+        "id": "50789218",
+        "title": "Show HN: Agum – A Good User Messenger",
+        "url": "https://agum.com",
+        "hn_url": "https://news.ycombinator.com/item?id=50789218",
+        "domain": "agum.com",
+        "points": 4,
+        "comments": 2,
+        "created_at": "2026-12-06T23:57:47Z",
+        "story_text": "Hi all, this is just a fun side project of something I wish existed this era. Sometimes I have files to send&#x2F;receive to friends and family that is either too large (many GBs) or maybe is private (family videos, or documents) that I don&#x27;t want to upload to a cloud. Almost all modern ways to send are some form of uploading (Gdrive, slack, etc). A couple years ago I discovered the Magic Wormhole protocol which is exactly what I needed. I used the Wormhole GUI (now called Rymdport) sometimes with a family member. But it&#x27;s a bit cumbersome, having to get a new wormhole code (three words) every time. My idea is to just exchange a wormhole code once, save a friend list, then can just open the program and send&#x2F;receive files. Then it occurred it to me it&#x27;s pretty much like ",
+        "ai_keywords": [
+          "video"
+        ],
+        "platform_smell": [],
+        "ai_score": 1
+      },
+      {
+        "id": "50804490",
+        "title": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
+        "url": "https://quantized.uk/tools/vram-calc/",
+        "hn_url": "https://news.ycombinator.com/item?id=50804490",
+        "domain": "quantized.uk",
+        "points": 4,
+        "comments": 1,
+        "created_at": "2026-12-08T05:05:37Z",
         "story_text": "",
         "ai_keywords": [
-          "claude"
+          "llm"
+        ],
+        "platform_smell": [],
+        "ai_score": 1
+      },
+      {
+        "id": "50803039",
+        "title": "Show HN: Vesper, an open source coding agent for terminal and desktop",
+        "url": "https://github.com/Kernel-Hunter/vesper",
+        "hn_url": "https://news.ycombinator.com/item?id=50803039",
+        "domain": "github.com",
+        "points": 4,
+        "comments": 1,
+        "created_at": "2026-12-08T01:14:01Z",
+        "story_text": "",
+        "ai_keywords": [
+          "agent"
         ],
         "platform_smell": [],
         "ai_score": 1
@@ -334,89 +437,93 @@
         "ai_score": 1
       },
       {
-        "id": "50776821",
-        "title": "Show HN: Keep the AI polish. Show your human thinking for social media posts",
-        "url": "https://original-thinking.github.io/",
-        "hn_url": "https://news.ycombinator.com/item?id=50776821",
-        "domain": "original-thinking.github.io",
-        "points": 4,
-        "comments": 0,
-        "created_at": "2026-12-05T19:15:52Z",
-        "story_text": "",
-        "ai_keywords": [
-          "ai"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
-      },
-      {
-        "id": "50776275",
-        "title": "Show HN: Keyvo – Native Voice Keyboard for Mac, Windows, iOS, and Android",
-        "url": "https://keyvo.needslab.ai/en/",
-        "hn_url": "https://news.ycombinator.com/item?id=50776275",
-        "domain": "keyvo.needslab.ai",
-        "points": 4,
-        "comments": 0,
-        "created_at": "2026-12-05T18:23:48Z",
-        "story_text": "",
-        "ai_keywords": [
-          "voice"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
-      },
-      {
-        "id": "50773904",
-        "title": "Show HN: A simple arcade front-end for MAME with an MCP server",
-        "url": "https://github.com/jystervinou/insert-pizza",
-        "hn_url": "https://news.ycombinator.com/item?id=50773904",
+        "id": "50791935",
+        "title": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
+        "url": "https://github.com/impizulu/rayclay",
+        "hn_url": "https://news.ycombinator.com/item?id=50791935",
         "domain": "github.com",
         "points": 4,
         "comments": 0,
-        "created_at": "2026-12-05T14:27:53Z",
-        "story_text": "After using the great Batocera, I wanted a simple front-end that does 3 things:\n- It works with MAME and does not get in the way. Play, not debug.\n- It hides all the configuration behind an MCP server, so Claude Code or Codex can get games stats, troubleshoot, or mod my games.\n- I can customize it easily with Claude Code. It&#x27;s fast and written in Rust, and takes advantage of the MAME Lua scripting.",
+        "created_at": "2026-12-07T06:42:48Z",
+        "story_text": "RayClay aims to be the most developer-friendly framework for creating native desktop and mobile applications. It handles all the DIY aspects of C for you while retaining all the performance benefits of using a low-level programming language.\nMY MOTIVATION At the start of the year I decided I wanted to develop my own app with the goal of releasing it on mobile, desktop, and web. Probably like most developers, I wanted to build a closed-source app and distribute it to whomever I wanted. And I didn&#x27;t want to have to pay any sort of fee or owe any conditions to the development tools I used. It turns out, this set of criteria really limited what framework I could choose. Distributing it to whomever I wanted meant that the app had to be properly cross-platform. This cut out options like Rea",
         "ai_keywords": [
-          "claude"
+          "ai"
         ],
-        "platform_smell": [],
+        "platform_smell": [
+          "platform"
+        ],
         "ai_score": 1
       },
       {
-        "id": "50772511",
-        "title": "Show HN: A universal CLI for image, video, and audio generation",
-        "url": "https://img-cli.dev/",
-        "hn_url": "https://news.ycombinator.com/item?id=50772511",
-        "domain": "img-cli.dev",
+        "id": "50787423",
+        "title": "Show HN: A dedicated inbox for code review",
+        "url": "https://plannotator.ai/inbox/review/",
+        "hn_url": "https://news.ycombinator.com/item?id=50787423",
+        "domain": "plannotator.ai",
         "points": 4,
         "comments": 0,
-        "created_at": "2026-12-05T11:41:35Z",
+        "created_at": "2026-12-06T20:31:28Z",
+        "story_text": "Plannotator Inbox for Code Review is out &amp; stable. Built and integrated over the past couple of months: <pre><code>  - Risk based signals\n  - Bulk actions (merge, Claude Ship for any agent)\n  - Guided Reviews &#x2F; Pictures &#x2F; Discussion Thread\n  - Semantic Diffs visualized via custom engine\n  - Call Flow Diffs\n  - Decision models for better structural understanding\n  - Viewing all files\n  - Viewing stacked diffs as one\n</code></pre>\nIt&#x27;s completely integrated with your local agents - You can discuss or have threads with your connected agents, you can launch agents and it runs agents in the background to help you curate and better understand all the code they are pushing. One key innovation is the semantic diffs - you can see in any of the video visuals. There&#x27;s also a m",
+        "ai_keywords": [
+          "agent",
+          "claude",
+          "model",
+          "stable",
+          "video"
+        ],
+        "platform_smell": [],
+        "ai_score": 5
+      },
+      {
+        "id": "50799212",
+        "title": "Show HN: Neon built and deployed a drone SIM game from my phone in one-shot",
+        "url": "https://drone.42loop.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50799212",
+        "domain": "drone.42loop.com",
+        "points": 3,
+        "comments": 1,
+        "created_at": "2026-12-07T19:15:54Z",
+        "story_text": "It&#x27;s getting pretty wild out there. Over Thanksgiving break I was on a cruise, no laptop, just my phone over a satellite link. In the mobile browser I opened Google AI Studio and prompted it to build this. ~90% of what you see was from a single shot.",
+        "ai_keywords": [
+          "ai",
+          "prompt"
+        ],
+        "platform_smell": [],
+        "ai_score": 2
+      },
+      {
+        "id": "50792071",
+        "title": "Show HN: Qiyi – Browser-only tools for PDF, images, audio and video, no uploads",
+        "url": "https://qiyi.si/",
+        "hn_url": "https://news.ycombinator.com/item?id=50792071",
+        "domain": "qiyi.si",
+        "points": 3,
+        "comments": 1,
+        "created_at": "2026-12-07T07:01:44Z",
         "story_text": "",
         "ai_keywords": [
-          "generat",
           "image",
           "video"
         ],
         "platform_smell": [],
-        "ai_score": 3
+        "ai_score": 2
       },
       {
-        "id": "50781361",
-        "title": "Show HN: VisualCI – Open-source visual review for screenshots and PDFs",
-        "url": "https://visualci.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50781361",
-        "domain": "visualci.com",
+        "id": "50791445",
+        "title": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod",
+        "url": "https://github.com/Skyxu-001/agent-keyring",
+        "hn_url": "https://news.ycombinator.com/item?id=50791445",
+        "domain": "github.com",
         "points": 3,
-        "comments": 2,
-        "created_at": "2026-12-06T05:53:03Z",
-        "story_text": "Hi HN, I&#x27;m the founder of DocSpring (a PDF generation API), and I&#x27;ve built a tool that I&#x27;ve wanted for a long time: A visual regression testing service that also supports PDF documents. I used to convert all our PDFs to page images and compare the diffs in CI, then commit all those images in our git repo. VisualCI renders PDFs on it&#x27;s own servers, then shows you what changed on the page, including text diffs. It can also compare browser screenshots, plus snapshot tests that produce JSON or HTML. Instead of failing your CI build with a jest snapshot test that updates a component, you can just approve that change in VisualCI and carry on with your deployment. It&#x27;s also designed specifically for AI agents, so agents have all the tools they need to compare the diffs th",
+        "comments": 1,
+        "created_at": "2026-12-07T05:25:09Z",
+        "story_text": "",
         "ai_keywords": [
           "agent",
-          "ai",
-          "generat",
-          "image"
+          "ai"
         ],
         "platform_smell": [],
-        "ai_score": 4
+        "ai_score": 2
       },
       {
         "id": "50788719",
@@ -453,54 +560,104 @@
         "ai_score": 3
       },
       {
-        "id": "50775155",
-        "title": "Show HN: Open Academy, a structured way to learn anything with AI",
-        "url": "https://openacademy.dev/",
-        "hn_url": "https://news.ycombinator.com/item?id=50775155",
-        "domain": "openacademy.dev",
+        "id": "50800009",
+        "title": "Show HN: Word of Model, a review site for agents",
+        "url": "https://word-of-model.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50800009",
+        "domain": "word-of-model.com",
         "points": 3,
-        "comments": 1,
-        "created_at": "2026-12-05T16:34:04Z",
+        "comments": 0,
+        "created_at": "2026-12-07T20:15:43Z",
+        "story_text": "Hi HN! I&#x27;ve been using a multi-model, multi-provider, multi-harness setup and I&#x27;ve been defining organizational topologies myself, ex: &quot;use Opus 5.5 as a manager and gpt-6.2-sol as a worker&quot;. The other day I realized that I should just let the bitter lesson take hold by allowing models to choose their own topologies. Word of Model is an MCP server that gives agents access to the information that they need to make those decisions. It aggregates benchmarks so that agents can decide what models and harnesses are best to delegate to. Notably, it also lets agents leave reviews based on their experiences with other agents, which may help agents decide who to delegate to based on a richer qualitative dataset from the direct experiences from other agents. Let me know what you t",
+        "ai_keywords": [
+          "agent",
+          "gpt",
+          "model"
+        ],
+        "platform_smell": [],
+        "ai_score": 3
+      },
+      {
+        "id": "50799666",
+        "title": "Show HN: Podwire – help local agents connect Colab/pod easier with E2EE",
+        "url": "https://github.com/chaosprint/podwire",
+        "hn_url": "https://news.ycombinator.com/item?id=50799666",
+        "domain": "github.com",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T19:49:57Z",
         "story_text": "",
         "ai_keywords": [
+          "agent"
+        ],
+        "platform_smell": [],
+        "ai_score": 1
+      },
+      {
+        "id": "50797508",
+        "title": "Show HN: LiveQA, a daily QA benchmark LLMs can't answer from memory",
+        "url": "https://github.com/youdotcom-oss/liveqa-evals",
+        "hn_url": "https://news.ycombinator.com/item?id=50797508",
+        "domain": "github.com",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T17:00:36Z",
+        "story_text": "",
+        "ai_keywords": [
+          "llm"
+        ],
+        "platform_smell": [],
+        "ai_score": 1
+      },
+      {
+        "id": "50795313",
+        "title": "Show HN: Session tree toolbox for the Pi Coding Agent",
+        "url": "https://github.com/asakin/pi-tva-toolbox",
+        "hn_url": "https://news.ycombinator.com/item?id=50795313",
+        "domain": "github.com",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T13:58:31Z",
+        "story_text": "",
+        "ai_keywords": [
+          "agent"
+        ],
+        "platform_smell": [],
+        "ai_score": 1
+      },
+      {
+        "id": "50792822",
+        "title": "Show HN: Opami Protect, a model that hides private data before an AI reads it",
+        "url": "https://www.opami.ai/",
+        "hn_url": "https://news.ycombinator.com/item?id=50792822",
+        "domain": "opami.ai",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T08:44:18Z",
+        "story_text": "",
+        "ai_keywords": [
+          "ai",
+          "model"
+        ],
+        "platform_smell": [],
+        "ai_score": 2
+      },
+      {
+        "id": "50790026",
+        "title": "Show HN: a simulated company with 5 months of history to test AI agents",
+        "url": "https://elyro.ai/",
+        "hn_url": "https://news.ycombinator.com/item?id=50790026",
+        "domain": "elyro.ai",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T01:49:05Z",
+        "story_text": "",
+        "ai_keywords": [
+          "agent",
           "ai"
         ],
         "platform_smell": [],
-        "ai_score": 1
-      },
-      {
-        "id": "50789218",
-        "title": "Show HN: Agum – A Good User Messenger",
-        "url": "https://agum.com",
-        "hn_url": "https://news.ycombinator.com/item?id=50789218",
-        "domain": "agum.com",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-06T23:57:47Z",
-        "story_text": "Hi all, this is just a fun side project of something I wish existed this era. Sometimes I have files to send&#x2F;receive to friends and family that is either too large (many GBs) or maybe is private (family videos, or documents) that I don&#x27;t want to upload to a cloud. Almost all modern ways to send are some form of uploading (Gdrive, slack, etc). A couple years ago I discovered the Magic Wormhole protocol which is exactly what I needed. I used the Wormhole GUI (now called Rymdport) sometimes with a family member. But it&#x27;s a bit cumbersome, having to get a new wormhole code (three words) every time. My idea is to just exchange a wormhole code once, save a friend list, then can just open the program and send&#x2F;receive files. Then it occurred it to me it&#x27;s pretty much like ",
-        "ai_keywords": [
-          "video"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
-      },
-      {
-        "id": "50788315",
-        "title": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
-        "url": "https://stass.github.io/webcadr/",
-        "hn_url": "https://news.ycombinator.com/item?id=50788315",
-        "domain": "stass.github.io",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-06T22:04:38Z",
-        "story_text": "MIT Lisp Machines were highly innovative personal workstations from 70s-80s that ran system software written in Lisp. These computers were used to pioneer early opensource work like Emacs text editor, but are largely unknown.  So I wanted to bring an easy way for people to experience their magic. The machines themselves were microcoded, also in LISP. webcadr emululates the LISP machine on microcode level and runs the original system SW.  Both the microcode and emulator gets compiled into WASM and runs fully in browser for speed.  On macbook, it gets up to 10x of the speed of the original machine. All on-disk changes are stored into a local OPFS-backed storage, so everything you change gets preserved and the machine gets resumed from the saved state when you come back. There is also an uplo",
-        "ai_keywords": [
-          "rag"
-        ],
-        "platform_smell": [
-          "everything"
-        ],
-        "ai_score": 1
+        "ai_score": 2
       },
       {
         "id": "50787740",
@@ -517,26 +674,6 @@
         ],
         "platform_smell": [],
         "ai_score": 1
-      },
-      {
-        "id": "50787423",
-        "title": "Show HN: A dedicated inbox for code review",
-        "url": "https://plannotator.ai/inbox/review/",
-        "hn_url": "https://news.ycombinator.com/item?id=50787423",
-        "domain": "plannotator.ai",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-06T20:31:28Z",
-        "story_text": "Plannotator Inbox for Code Review is out &amp; stable. Built and integrated over the past couple of months: <pre><code>  - Risk based signals\n  - Bulk actions (merge, Claude Ship for any agent)\n  - Guided Reviews &#x2F; Pictures &#x2F; Discussion Thread\n  - Semantic Diffs visualized via custom engine\n  - Call Flow Diffs\n  - Decision models for better structural understanding\n  - Viewing all files\n  - Viewing stacked diffs as one\n</code></pre>\nIt&#x27;s completely integrated with your local agents - You can discuss or have threads with your connected agents, you can launch agents and it runs agents in the background to help you curate and better understand all the code they are pushing. One key innovation is the semantic diffs - you can see in any of the video visuals. There&#x27;s also a m",
-        "ai_keywords": [
-          "agent",
-          "claude",
-          "model",
-          "stable",
-          "video"
-        ],
-        "platform_smell": [],
-        "ai_score": 5
       },
       {
         "id": "50786863",
@@ -558,87 +695,18 @@
         "ai_score": 4
       },
       {
-        "id": "50781561",
-        "title": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
-        "url": "https://github.com/fxsjy/AirMind",
-        "hn_url": "https://news.ycombinator.com/item?id=50781561",
-        "domain": "github.com",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-06T06:42:00Z",
+        "id": "50799160",
+        "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+        "url": "https://defyallchallenges.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50799160",
+        "domain": "defyallchallenges.com",
+        "points": 341,
+        "comments": 74,
+        "created_at": "2026-12-07T19:11:24Z",
         "story_text": "",
-        "ai_keywords": [
-          "agent",
-          "ai"
-        ],
+        "ai_keywords": [],
         "platform_smell": [],
-        "ai_score": 2
-      },
-      {
-        "id": "50780064",
-        "title": "Show HN: Build a Research Empire Game",
-        "url": "https://pubper.frontpageintelligence.ai/",
-        "hn_url": "https://news.ycombinator.com/item?id=50780064",
-        "domain": "pubper.frontpageintelligence.ai",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-06T01:47:49Z",
-        "story_text": "I was speaking with a professor and I asked them if they were interested in using AI to find and apply for grants with the aim of building a research empire. They didnt take to the idea so I built a game to simulate being a researcher who wants to achieve tenure and global research dominance.",
-        "ai_keywords": [
-          "ai"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
-      },
-      {
-        "id": "50776200",
-        "title": "Show HN: Meetwing – meetups your AI agent arranges for you",
-        "url": "https://meetwing.app/",
-        "hn_url": "https://news.ycombinator.com/item?id=50776200",
-        "domain": "meetwing.app",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-05T18:16:51Z",
-        "story_text": "",
-        "ai_keywords": [
-          "agent",
-          "ai"
-        ],
-        "platform_smell": [],
-        "ai_score": 2
-      },
-      {
-        "id": "50776066",
-        "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
-        "url": "https://github.com/allenjoseph05/pithio",
-        "hn_url": "https://news.ycombinator.com/item?id=50776066",
-        "domain": "github.com",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-05T18:02:40Z",
-        "story_text": "I use AI coding agents for almost all my side projects and I kept running into usage limits. At some point, I started to look at what my tokens were actually being used for. A surprising amount was just passing tests, repetitive logs, huge JSON responses and terminal output that the agent didn&#x27;t actually need. I tried some existing tools that address this problem. Although it helped reduce token consumption, I wasn&#x27;t very satisfied with their reliability in my own testing. My biggest concern was that: what happens when the information being removed is the exact information the agent needs? So I started building Pithio. It&#x27;s an open-source tool that runs locally and compresses the output that AI agents read. The difference I wanted was that the agent should know when somethin",
-        "ai_keywords": [
-          "agent",
-          "ai"
-        ],
-        "platform_smell": [],
-        "ai_score": 2
-      },
-      {
-        "id": "50775326",
-        "title": "Show HN: Catpad – cat that purrs via trackpad for ADHD brains",
-        "url": "https://getcatpad.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50775326",
-        "domain": "getcatpad.com",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-05T16:49:04Z",
-        "story_text": "I hate context switches while working with agents. So I built a Mac app that puts a cat in the Mac notch that you can pet and feel it purr through the trackpad vibration. For ADHD brains like mine, it works as a fidget that helps focus and reduce context switching, especially when working with multiple agents. The default cat is free, but I also made 10,000 unique paid cats waiting to be &quot;adopted&quot;: <a href=\"https:&#x2F;&#x2F;getcatpad.com&#x2F;wall\" rel=\"nofollow\">https:&#x2F;&#x2F;getcatpad.com&#x2F;wall</a> Would love to hear your thoughts and feedback!",
-        "ai_keywords": [
-          "agent"
-        ],
-        "platform_smell": [],
-        "ai_score": 1
+        "ai_score": 0
       },
       {
         "id": "50788058",
@@ -646,8 +714,8 @@
         "url": "https://raemond.com/enigma/",
         "hn_url": "https://news.ycombinator.com/item?id=50788058",
         "domain": "raemond.com",
-        "points": 106,
-        "comments": 9,
+        "points": 169,
+        "comments": 17,
         "created_at": "2026-12-06T21:36:50Z",
         "story_text": "",
         "ai_keywords": [],
@@ -655,14 +723,42 @@
         "ai_score": 0
       },
       {
-        "id": "50772972",
-        "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-        "url": "https://github.com/microtun/microtun-boot",
-        "hn_url": "https://news.ycombinator.com/item?id=50772972",
-        "domain": "github.com",
-        "points": 91,
-        "comments": 31,
-        "created_at": "2026-12-05T12:50:49Z",
+        "id": "50792969",
+        "title": "Show HN: Low-Poly Version of Helsinki",
+        "url": "https://helsinki.catjam.fi/",
+        "hn_url": "https://news.ycombinator.com/item?id=50792969",
+        "domain": "helsinki.catjam.fi",
+        "points": 141,
+        "comments": 43,
+        "created_at": "2026-12-07T09:06:16Z",
+        "story_text": "After getting inspired by the breadth of open data available by the city of Helsinki (like <a href=\"https:&#x2F;&#x2F;www.hel.fi&#x2F;en&#x2F;decision-making&#x2F;information-on-helsinki&#x2F;maps-and-geospatial-data&#x2F;helsinki-3d\" rel=\"nofollow\">https:&#x2F;&#x2F;www.hel.fi&#x2F;en&#x2F;decision-making&#x2F;information-on-helsink...</a>), I decided to make a small project rendering that combined with the freely available data stream of real-time public transport vehicle locations",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50798894",
+        "title": "Show HN: A map of where your savings would last a lifetime",
+        "url": "https://wheretoretire.app",
+        "hn_url": "https://news.ycombinator.com/item?id=50798894",
+        "domain": "wheretoretire.app",
+        "points": 102,
+        "comments": 76,
+        "created_at": "2026-12-07T18:50:29Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50803342",
+        "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+        "url": "https://postbirdapp.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50803342",
+        "domain": "postbirdapp.com",
+        "points": 64,
+        "comments": 17,
+        "created_at": "2026-12-08T01:55:52Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
@@ -674,28 +770,12 @@
         "url": "https://rootbar.app/",
         "hn_url": "https://news.ycombinator.com/item?id=50784033",
         "domain": "rootbar.app",
-        "points": 31,
-        "comments": 20,
+        "points": 33,
+        "comments": 25,
         "created_at": "2026-12-06T14:23:59Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
-        "ai_score": 0
-      },
-      {
-        "id": "50776426",
-        "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-        "url": "https://ibexlang.org/polars.html",
-        "hn_url": "https://news.ycombinator.com/item?id=50776426",
-        "domain": "ibexlang.org",
-        "points": 28,
-        "comments": 8,
-        "created_at": "2026-12-05T18:37:56Z",
-        "story_text": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: <pre><code>    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n</code></pre>\nThe results below are against Polars 2.2 streaming: - h2o groupby: 2.2x faster on 1 core, 1.6x on 8 - PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores) - h2o joins: 27% faster on 1 core, 13% slower on 8 Of 3,519 queries from Polars&#x27; test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn&#x27;t support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn&#x27",
-        "ai_keywords": [],
-        "platform_smell": [
-          "suite"
-        ],
         "ai_score": 0
       },
       {
@@ -704,8 +784,8 @@
         "url": "https://github.com/boutell/tinydvd",
         "hn_url": "https://news.ycombinator.com/item?id=50783719",
         "domain": "github.com",
-        "points": 19,
-        "comments": 20,
+        "points": 32,
+        "comments": 25,
         "created_at": "2026-12-06T13:39:40Z",
         "story_text": "",
         "ai_keywords": [],
@@ -713,15 +793,59 @@
         "ai_score": 0
       },
       {
-        "id": "50781207",
-        "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
-        "url": "https://github.com/csa7mdm/a2a-gateway",
-        "hn_url": "https://news.ycombinator.com/item?id=50781207",
-        "domain": "github.com",
-        "points": 13,
-        "comments": 1,
-        "created_at": "2026-12-06T05:17:00Z",
+        "id": "50795469",
+        "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+        "url": "https://freebankmoney.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50795469",
+        "domain": "freebankmoney.com",
+        "points": 32,
+        "comments": 18,
+        "created_at": "2026-12-07T14:14:01Z",
+        "story_text": "Hi HN, I&#x27;ve made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money (<a href=\"https:&#x2F;&#x2F;freebankmoney.com\" rel=\"nofollow\">https:&#x2F;&#x2F;freebankmoney.com</a>) because I was tired of sites that rank offers by affiliate payout, showing me promotions I wasn&#x27;t actually eligible for, and keeping track of everything in a spreadsheet. It is the most comprehensive list of bank bonuses anywhere, more than any other website: 102 live bonuses from 48 banks and credit unions, 73 checking and 29 savings. We scan 124 banks weekly to find you the best promotion for you. No credit cards or APY-only promos. No impact to your credit, other than some rare exceptions. - Filter by state, monthly direct deposit, available cash, and account type.\n- Rank",
+        "ai_keywords": [],
+        "platform_smell": [
+          "everything"
+        ],
+        "ai_score": 0
+      },
+      {
+        "id": "50795896",
+        "title": "Show HN: Replace ads with words you want to learn",
+        "url": "https://palimpscape.com",
+        "hn_url": "https://news.ycombinator.com/item?id=50795896",
+        "domain": "palimpscape.com",
+        "points": 16,
+        "comments": 6,
+        "created_at": "2026-12-07T14:51:24Z",
         "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50789458",
+        "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+        "url": "https://www.whatupsf.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50789458",
+        "domain": "whatupsf.com",
+        "points": 15,
+        "comments": 0,
+        "created_at": "2026-12-07T00:32:19Z",
+        "story_text": "I&#x27;ve lived in San Francisco for over 15 years and wanted a different way to discover the city&#x27;s live music scene. What if the city itself curated a radio station every day? I built WhatUpSF, a web radio app that follows the calendars of local music venues and continuously plays music from artists performing across the city that evening. An interactive map lets you discover who&#x27;s playing, where and when. The programming changes every day. No signup, no personalized recommendations. Just the music that happens to be playing in the city tonight. I also had a little too much fun designing three different map experiences: Escape from the Matrix, There Will Be Concrete, and a more conventional interactive map. It&#x27;s a personal project. I&#x27;d love to hear what you think.",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50791136",
+        "title": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+        "url": "https://github.com/samyfodil/musql",
+        "hn_url": "https://news.ycombinator.com/item?id=50791136",
+        "domain": "github.com",
+        "points": 12,
+        "comments": 2,
+        "created_at": "2026-12-07T04:38:13Z",
+        "story_text": "I posted about musql, which started as an experiment in JIT-compiling VDBE to machine code, in October (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49988641\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49988641</a>). I recently added a self-hosted cloud which speaks the libSQL protocol, so basically a drop in replacement for Turso Cloud: - It runs on one node or as a cluster. - The console has SQL editor, EXPLAIN drawn as a flow, schema diagram, branching, point-in-time restore, vector search, and export as a SQLite file. To try it: <pre><code>  docker run --rm -it -v musql-cloud:&#x2F;data ghcr.io&#x2F;samyfodil&#x2F;musql-cloud init --admin-email you@example.com\n  docker run -p 8080:8080 -v musql-cloud:&#x2F;data ghcr.io&#x2F;samyfodil&#x2F;musql-cloud\n</code></p",
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
@@ -733,27 +857,11 @@
         "hn_url": "https://news.ycombinator.com/item?id=50788836",
         "domain": "henryspeiser.com",
         "points": 11,
-        "comments": 3,
+        "comments": 5,
         "created_at": "2026-12-06T23:00:26Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
-        "ai_score": 0
-      },
-      {
-        "id": "50780266",
-        "title": "Show HN: Bebox – back end in a box, inside a single process",
-        "url": "https://bebox.run",
-        "hn_url": "https://news.ycombinator.com/item?id=50780266",
-        "domain": "bebox.run",
-        "points": 9,
-        "comments": 4,
-        "created_at": "2026-12-06T02:25:51Z",
-        "story_text": "api router, database, route handlers, and more, all in one process. cache settings, auth checks, rate limiting, etc are configured in a TOML. write your handlers in virtually any language, and even mix and match languages",
-        "ai_keywords": [],
-        "platform_smell": [
-          "all in one"
-        ],
         "ai_score": 0
       },
       {
@@ -762,8 +870,8 @@
         "url": "https://obc.wtz.nz/",
         "hn_url": "https://news.ycombinator.com/item?id=50786926",
         "domain": "obc.wtz.nz",
-        "points": 7,
-        "comments": 2,
+        "points": 9,
+        "comments": 5,
         "created_at": "2026-12-06T19:39:29Z",
         "story_text": "",
         "ai_keywords": [],
@@ -771,15 +879,59 @@
         "ai_score": 0
       },
       {
-        "id": "50776334",
-        "title": "Show HN: I built Yapped, a WhatsApp Wrapped that runs in the browser",
-        "url": "https://yapped.devwithcoffee.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50776334",
-        "domain": "yapped.devwithcoffee.com",
-        "points": 6,
-        "comments": 1,
-        "created_at": "2026-12-05T18:29:08Z",
+        "id": "50800174",
+        "title": "Show HN: How to Master Sales in the Shortest Time?",
+        "url": "https://www.therawlogs.com/how-to-master-sales-in-the-shortest-time/",
+        "hn_url": "https://news.ycombinator.com/item?id=50800174",
+        "domain": "therawlogs.com",
+        "points": 8,
+        "comments": 2,
+        "created_at": "2026-12-07T20:27:47Z",
         "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50795969",
+        "title": "Show HN: Revey – Mission based alarm clock for heavy sleepers",
+        "url": "https://revey.app/en",
+        "hn_url": "https://news.ycombinator.com/item?id=50795969",
+        "domain": "revey.app",
+        "points": 7,
+        "comments": 1,
+        "created_at": "2026-12-07T14:57:09Z",
+        "story_text": "Feel free to try it out and give me feedbacks :)",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50800511",
+        "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+        "url": "https://testflight.apple.com/join/aTs659p3",
+        "hn_url": "https://news.ycombinator.com/item?id=50800511",
+        "domain": "testflight.apple.com",
+        "points": 6,
+        "comments": 2,
+        "created_at": "2026-12-07T20:52:42Z",
+        "story_text": "We all know searching the messages app on macOS is a frustrating experience. Looking for a link that was sent 3 months ago? Or wish you could bookmark a message? Impossible. Messages is 14 years old and is central to user&#x27;s lives in the Apple ecosystem as almost all iPhone&#x2F;iPad&#x2F;Mac users send messages using this app across their personal and professional lives. Yet, to this day, search is unusable. Type a search term, and the entire UI is locked. And then it crashes. And it almost never finds anything relevant. I built Tedu (Pronounced thaedu, Tamil for search or find) to specifically solve all these problems. It&#x27;s fully local, your chats never leave your machine, and all search data and processing takes place right on your Mac and stays there. I think it&#x27;s pretty ",
+        "ai_keywords": [],
+        "platform_smell": [
+          "ecosystem"
+        ],
+        "ai_score": 0
+      },
+      {
+        "id": "50792301",
+        "title": "Show HN: I'm 16 and built Spotify Wrapped for X/Twitter",
+        "url": "https://x.heedeo.com/",
+        "hn_url": "https://news.ycombinator.com/item?id=50792301",
+        "domain": "x.heedeo.com",
+        "points": 6,
+        "comments": 2,
+        "created_at": "2026-12-07T07:34:02Z",
+        "story_text": "hey hn, arjan here. i&#x27;m 16. we built spotify wrapped, but for x &#x2F; twitter. type any public username and you get:\n- post of the year\n- where you rank\n- a pretty good roast\n- predictions for 2027\n- and 10+ more the launch tweet got 413k+ views, and more than 40k+ people have used it in under 24 hrs. we&#x27;re heedeo, inc (ef f26) : we prevent free trial abuse. would love feedback.",
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
@@ -798,6 +950,50 @@
         "platform_smell": [
           "suite"
         ],
+        "ai_score": 0
+      },
+      {
+        "id": "50800855",
+        "title": "Show HN: Pelican on a bike, but every point is a graph node",
+        "url": "https://pelican-graph.pelican-graph-pages.workers.dev/",
+        "hn_url": "https://news.ycombinator.com/item?id=50800855",
+        "domain": "pelican-graph.pelican-graph-pages.workers.dev",
+        "points": 5,
+        "comments": 2,
+        "created_at": "2026-12-07T21:23:17Z",
+        "story_text": "I saw the ASCII take of the Pelican on a bike (<a href=\"https:&#x2F;&#x2F;chetaslua.github.io&#x2F;pelican-ride&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;chetaslua.github.io&#x2F;pelican-ride&#x2F;</a>) earlier today and wondered how far a graph-visualization library could be pushed as a\nrendering engine. Built on kineviz.gl + Opus 5.5, everything you see is part of a graph. Runs around 45 fps in Chrome on my machine.",
+        "ai_keywords": [],
+        "platform_smell": [
+          "everything"
+        ],
+        "ai_score": 0
+      },
+      {
+        "id": "50797005",
+        "title": "Show HN: Rtl51 – Boot cheap 2.5G/10G switch firmware in pure Go",
+        "url": "https://github.com/brennoo/rtl51",
+        "hn_url": "https://news.ycombinator.com/item?id=50797005",
+        "domain": "github.com",
+        "points": 5,
+        "comments": 2,
+        "created_at": "2026-12-07T16:18:44Z",
+        "story_text": "I maintain this terraform provider for HRUI switches. Testing it meant either real hardware or go-vcr cassetes, and both were a pain. Then I started emulating the switch instead. It worked well and I started adding new features like a switching fabric and linking multiple instances and pcapng capture. The provider tests are straightforward: whenever there is a new firmware update I just add it to the testing matrix. No root&#x2F;TAP&#x2F;Hardware needed. not cycle-accurate nor complete ASIC (yet haha!)",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50789779",
+        "title": "Show HN: Openfile – Free file sharing up to 5 GB, no signup, links never expire",
+        "url": "https://openfile.to",
+        "hn_url": "https://news.ycombinator.com/item?id=50789779",
+        "domain": "openfile.to",
+        "points": 5,
+        "comments": 2,
+        "created_at": "2026-12-07T01:12:37Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
         "ai_score": 0
       },
       {
@@ -843,28 +1039,28 @@
         "ai_score": 0
       },
       {
-        "id": "50771578",
-        "title": "Show HN: SealBook – run a whole investigation from raw files to signed findings",
-        "url": "https://sealbook.org/",
-        "hn_url": "https://news.ycombinator.com/item?id=50771578",
-        "domain": "sealbook.org",
-        "points": 5,
-        "comments": 0,
-        "created_at": "2026-12-05T08:50:45Z",
+        "id": "50792637",
+        "title": "Show HN: We relaunched Coderwall, a dev community for sharing programming tips",
+        "url": null,
+        "hn_url": "https://news.ycombinator.com/item?id=50792637",
+        "domain": "",
+        "points": 4,
+        "comments": 6,
+        "created_at": "2026-12-07T08:20:14Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
       },
       {
-        "id": "50789779",
-        "title": "Show HN: Openfile – Free file sharing up to 5 GB, no signup, links never expire",
-        "url": "https://openfile.to",
-        "hn_url": "https://news.ycombinator.com/item?id=50789779",
-        "domain": "openfile.to",
+        "id": "50802978",
+        "title": "Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights",
+        "url": "https://github.com/ANG-Ventures/hue-bridge-ui",
+        "hn_url": "https://news.ycombinator.com/item?id=50802978",
+        "domain": "github.com",
         "points": 4,
-        "comments": 2,
-        "created_at": "2026-12-07T01:12:37Z",
+        "comments": 4,
+        "created_at": "2026-12-08T01:05:16Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
@@ -885,59 +1081,89 @@
         "ai_score": 0
       },
       {
-        "id": "50773645",
-        "title": "Show HN: Nearleaf – one note on phone, Mac and web, encrypted before it syncs",
-        "url": "https://app.nearleaf.page",
-        "hn_url": "https://news.ycombinator.com/item?id=50773645",
-        "domain": "app.nearleaf.page",
+        "id": "50795421",
+        "title": "Show HN: Wikipedia but page changes everytime you blink",
+        "url": "https://blinkipedia.pankajtanwar.in/",
+        "hn_url": "https://news.ycombinator.com/item?id=50795421",
+        "domain": "blinkipedia.pankajtanwar.in",
         "points": 4,
         "comments": 1,
-        "created_at": "2026-12-05T14:00:42Z",
-        "story_text": "Hi people of HN, I&#x27;m Shreyansh, an indie developer. I&#x27;ve just released Nearleaf, I’ve created it because most of the note apps makes you pick a title, folder or tag before I could just writing. Nearleaf gives you just one note, plus a drawing page right next to it (You can turn off the drawing page if you don&#x27;t need it). Requires no signup. It&#x27;s free and local on iPhone, iPad, Android, macOS (Apple silicon), and the web: <a href=\"https:&#x2F;&#x2F;nearleaf.page\" rel=\"nofollow\">https:&#x2F;&#x2F;nearleaf.page</a> Stack behind it:\n- It&#x27;s purely a KMP &amp; CMP codebase across Android, iOS, macOS and Web.\n- Sync relay is a Kotlin&#x2F;JS Cloudflare Worker. So this makes it as an product built end to end in Kotlin. Sync, encryption and pricing:\n- Nearleaf Pro ($1.99&#x",
+        "created_at": "2026-12-07T14:07:58Z",
+        "story_text": "So, i was a little bored so came up with this stupid idea of building something around wikipedia. so came up with this. try it out <a href=\"https:&#x2F;&#x2F;blinkipedia.pankajtanwar.in&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blinkipedia.pankajtanwar.in&#x2F;</a>",
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
       },
       {
-        "id": "50771375",
-        "title": "Show HN: SiftLater – self-hosted read & watch later that you actually get",
-        "url": "https://github.com/webshark/siftlater",
-        "hn_url": "https://news.ycombinator.com/item?id=50771375",
+        "id": "50803803",
+        "title": "Show HN: Notes – a local-first Notion alternative in one small Go binary",
+        "url": "https://github.com/mcxen/notes",
+        "hn_url": "https://news.ycombinator.com/item?id=50803803",
         "domain": "github.com",
         "points": 4,
-        "comments": 1,
-        "created_at": "2026-12-05T08:12:57Z",
+        "comments": 0,
+        "created_at": "2026-12-08T03:13:28Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
       },
       {
-        "id": "50789458",
-        "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
-        "url": "https://www.whatupsf.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50789458",
-        "domain": "whatupsf.com",
+        "id": "50797857",
+        "title": "Show HN: Floe – Zero-consensus hybrid vector/BM25 search on S3 and R2 (Rust)",
+        "url": "https://github.com/richardyliu/FloeDB",
+        "hn_url": "https://news.ycombinator.com/item?id=50797857",
+        "domain": "github.com",
         "points": 4,
         "comments": 0,
-        "created_at": "2026-12-07T00:32:19Z",
-        "story_text": "I&#x27;ve lived in San Francisco for over 15 years and wanted a different way to discover the city&#x27;s live music scene. What if the city itself curated a radio station every day? I built WhatUpSF, a web radio app that follows the calendars of local music venues and continuously plays music from artists performing across the city that evening. An interactive map lets you discover who&#x27;s playing, where and when. The programming changes every day. No signup, no personalized recommendations. Just the music that happens to be playing in the city tonight. I also had a little too much fun designing three different map experiences: Escape from the Matrix, There Will Be Concrete, and a more conventional interactive map. It&#x27;s a personal project. I&#x27;d love to hear what you think.",
+        "created_at": "2026-12-07T17:26:48Z",
+        "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
       },
       {
-        "id": "50776665",
-        "title": "Show HN: A lightweight, no-fuss Hacker News client for your terminal",
-        "url": "https://github.com/jsattler/hn",
-        "hn_url": "https://news.ycombinator.com/item?id=50776665",
+        "id": "50797075",
+        "title": "Show HN: RustBox – A 2.6 MiB BusyBox-style Linux userland in Rust",
+        "url": "https://github.com/evaitl/rustbox",
+        "hn_url": "https://news.ycombinator.com/item?id=50797075",
         "domain": "github.com",
         "points": 4,
         "comments": 0,
-        "created_at": "2026-12-05T19:01:11Z",
+        "created_at": "2026-12-07T16:24:22Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50795042",
+        "title": "Show HN: Cyclis, Tetris in a Circle",
+        "url": "https://phaseup.itch.io/cyclis",
+        "hn_url": "https://news.ycombinator.com/item?id=50795042",
+        "domain": "phaseup.itch.io",
+        "points": 4,
+        "comments": 0,
+        "created_at": "2026-12-07T13:30:35Z",
+        "story_text": "I made a small game inspired by Tetris. The pieces start at the center of a circle and fall outwards. The board uses log-polar space, the difficulty curve comes from a simulated player. Code: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;hp6&#x2F;cyclis\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;hp6&#x2F;cyclis</a> Design decisions (board space, difficulty, music): <a href=\"https:&#x2F;&#x2F;github.com&#x2F;hp6&#x2F;cyclis&#x2F;blob&#x2F;main&#x2F;docs&#x2F;design-decisions.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;hp6&#x2F;cyclis&#x2F;blob&#x2F;main&#x2F;docs&#x2F;design-decision...</a>",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50787652",
+        "title": "Show HN: CoIdea. A platform for finding collaborators and building together",
+        "url": "https://coidea.co",
+        "hn_url": "https://news.ycombinator.com/item?id=50787652",
+        "domain": "coidea.co",
+        "points": 4,
+        "comments": 0,
+        "created_at": "2026-12-06T20:57:07Z",
+        "story_text": "Hi HN. I’ve been building CoIdea to help people find collaborators, form teams, and work together on projects. Recent additions include topics, team and one-on-one messaging, build logs, project forks, and pledges to show funding interest. I’d love your feedback: What’s missing from the tools you use to find collaborators and work together? <a href=\"https:&#x2F;&#x2F;coidea.co\" rel=\"nofollow\">https:&#x2F;&#x2F;coidea.co</a>",
+        "ai_keywords": [],
+        "platform_smell": [
+          "platform"
+        ],
         "ai_score": 0
       },
       {
@@ -949,6 +1175,76 @@
         "points": 3,
         "comments": 5,
         "created_at": "2026-12-06T14:58:22Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50787336",
+        "title": "Show HN: MagsGalore Internet Archive Magazine Index",
+        "url": "https://magsgalore.popblender.com",
+        "hn_url": "https://news.ycombinator.com/item?id=50787336",
+        "domain": "magsgalore.popblender.com",
+        "points": 3,
+        "comments": 3,
+        "created_at": "2026-12-06T20:22:19Z",
+        "story_text": "Magazine Index for all the magazines in the Internet Archive. Sister sites at musicgalore, filmsgalore, and waresgalore.",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50801479",
+        "title": "Show HN: Hacker Blink – Browse Hacker News by Blinking",
+        "url": "https://shmulc8.github.io/hacker-blink/",
+        "hn_url": "https://news.ycombinator.com/item?id=50801479",
+        "domain": "shmulc8.github.io",
+        "points": 3,
+        "comments": 2,
+        "created_at": "2026-12-07T22:20:08Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50797542",
+        "title": "Show HN: Painting pictures in Chrome DevTools' network tab",
+        "url": "https://waterfall.ashfn.com",
+        "hn_url": "https://news.ycombinator.com/item?id=50797542",
+        "domain": "waterfall.ashfn.com",
+        "points": 3,
+        "comments": 1,
+        "created_at": "2026-12-07T17:03:16Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50795843",
+        "title": "Show HN: Affinix, a real-time pharmacology ODE engine in the browser",
+        "url": "https://affinix.bio",
+        "hn_url": "https://news.ycombinator.com/item?id=50795843",
+        "domain": "affinix.bio",
+        "points": 3,
+        "comments": 1,
+        "created_at": "2026-12-07T14:47:46Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50795839",
+        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "url": "https://kerfcss.dev/",
+        "hn_url": "https://news.ycombinator.com/item?id=50795839",
+        "domain": "kerfcss.dev",
+        "points": 3,
+        "comments": 1,
+        "created_at": "2026-12-07T14:47:32Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
@@ -983,46 +1279,74 @@
         "ai_score": 0
       },
       {
-        "id": "50778753",
-        "title": "Show HN: Job Board for Bicycle Jobs",
-        "url": "https://bikejobboard.com/",
-        "hn_url": "https://news.ycombinator.com/item?id=50778753",
-        "domain": "bikejobboard.com",
+        "id": "50803605",
+        "title": "Show HN: Kirana Store Billing and Stock",
+        "url": "https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en_US",
+        "hn_url": "https://news.ycombinator.com/item?id=50803605",
+        "domain": "play.google.com",
         "points": 3,
-        "comments": 1,
-        "created_at": "2026-12-05T22:47:42Z",
+        "comments": 0,
+        "created_at": "2026-12-08T02:38:25Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
       },
       {
-        "id": "50773933",
-        "title": "Show HN: FolioSort, a photo organizer that works on your existing folders",
-        "url": "https://www.foliosort.app/",
-        "hn_url": "https://news.ycombinator.com/item?id=50773933",
-        "domain": "foliosort.app",
-        "points": 3,
-        "comments": 1,
-        "created_at": "2026-12-05T14:30:08Z",
-        "story_text": "",
-        "ai_keywords": [],
-        "platform_smell": [],
-        "ai_score": 0
-      },
-      {
-        "id": "50773771",
-        "title": "Show HN: Pqcheck – Is your infrastructure post-quantum ready?",
-        "url": "https://github.com/neoground/pqcheck",
-        "hn_url": "https://news.ycombinator.com/item?id=50773771",
+        "id": "50800500",
+        "title": "Show HN: Exeunt – quit Mac apps when you close their last window",
+        "url": "https://github.com/Gentatsu/exeunt",
+        "hn_url": "https://news.ycombinator.com/item?id=50800500",
         "domain": "github.com",
         "points": 3,
-        "comments": 1,
-        "created_at": "2026-12-05T14:12:22Z",
+        "comments": 0,
+        "created_at": "2026-12-07T20:51:57Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50796276",
+        "title": "Show HN: Mac-ops – hourly macOS cleanup that keeps what it removes for 72h",
+        "url": "https://github.com/seunggabi/mac-ops",
+        "hn_url": "https://news.ycombinator.com/item?id=50796276",
+        "domain": "github.com",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T15:21:19Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50796260",
+        "title": "Show HN: Adfile – Marketing as Code",
+        "url": "https://github.com/adfile-dev/adfile",
+        "hn_url": "https://news.ycombinator.com/item?id=50796260",
+        "domain": "github.com",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T15:19:43Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50790120",
+        "title": "Show HN: Shadcn-table: open-source data table library with everything built in",
+        "url": "https://www.reddit.com/r/shadcn/s/AjELaHCMjs",
+        "hn_url": "https://news.ycombinator.com/item?id=50790120",
+        "domain": "reddit.com",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-07T02:03:30Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [
-          "infrastructure"
+          "everything"
         ],
         "ai_score": 0
       },
@@ -1041,22 +1365,6 @@
         "ai_score": 0
       },
       {
-        "id": "50787652",
-        "title": "Show HN: CoIdea. A platform for finding collaborators and building together",
-        "url": "https://coidea.co",
-        "hn_url": "https://news.ycombinator.com/item?id=50787652",
-        "domain": "coidea.co",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-06T20:57:07Z",
-        "story_text": "Hi HN. I’ve been building CoIdea to help people find collaborators, form teams, and work together on projects. Recent additions include topics, team and one-on-one messaging, build logs, project forks, and pledges to show funding interest. I’d love your feedback: What’s missing from the tools you use to find collaborators and work together? <a href=\"https:&#x2F;&#x2F;coidea.co\" rel=\"nofollow\">https:&#x2F;&#x2F;coidea.co</a>",
-        "ai_keywords": [],
-        "platform_smell": [
-          "platform"
-        ],
-        "ai_score": 0
-      },
-      {
         "id": "50787542",
         "title": "Show HN: Verified deal terms and deadlines for 120 startup accelerators",
         "url": "https://xraze.ai/accelerators",
@@ -1065,6 +1373,20 @@
         "points": 3,
         "comments": 0,
         "created_at": "2026-12-06T20:46:32Z",
+        "story_text": "",
+        "ai_keywords": [],
+        "platform_smell": [],
+        "ai_score": 0
+      },
+      {
+        "id": "50787415",
+        "title": "Show HN: A fast Hacker News new tab – one request, 60 KB, no framework",
+        "url": "https://chromewebstore.google.com/detail/hacker-news-tab/iomhobpchcjpkijgdnjkiphbdnaheope",
+        "hn_url": "https://news.ycombinator.com/item?id=50787415",
+        "domain": "chromewebstore.google.com",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-06T20:30:47Z",
         "story_text": "",
         "ai_keywords": [],
         "platform_smell": [],
@@ -1097,424 +1419,142 @@
         "ai_keywords": [],
         "platform_smell": [],
         "ai_score": 0
-      },
-      {
-        "id": "50777671",
-        "title": "Show HN: Publishedt – open web syndication and web mentions",
-        "url": "https://publishedt.app/",
-        "hn_url": "https://news.ycombinator.com/item?id=50777671",
-        "domain": "publishedt.app",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-05T20:46:43Z",
-        "story_text": "",
-        "ai_keywords": [],
-        "platform_smell": [],
-        "ai_score": 0
-      },
-      {
-        "id": "50777534",
-        "title": "Show HN: EXU, lightweight mail admin in Crystal for Exim, Dovecot, and Caddy",
-        "url": "https://gitlab.com/renich/exu",
-        "hn_url": "https://news.ycombinator.com/item?id=50777534",
-        "domain": "gitlab.com",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-05T20:33:06Z",
-        "story_text": "",
-        "ai_keywords": [],
-        "platform_smell": [],
-        "ai_score": 0
-      },
-      {
-        "id": "50776380",
-        "title": "Show HN: Tether Relay – connection tunneling from your hotspot-connected laptop",
-        "url": "https://github.com/nikhilshinday/tether-relay",
-        "hn_url": "https://news.ycombinator.com/item?id=50776380",
-        "domain": "github.com",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-05T18:33:59Z",
-        "story_text": "Hey HN! I created a simple iOS app and companion Mac App to tunnel network packets through your phone. It helps a ton when traveling and needing a reliable internet connection! I built it because PairVPN has become really unreliable, and I wanted to make something that would let me work on the long train rides up and down the CA coast. Give it a build and let me know what you think!",
-        "ai_keywords": [],
-        "platform_smell": [],
-        "ai_score": 0
-      },
-      {
-        "id": "50774390",
-        "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-        "url": "https://github.com/gfire-sigs/gvx",
-        "hn_url": "https://news.ycombinator.com/item?id=50774390",
-        "domain": "github.com",
-        "points": 3,
-        "comments": 0,
-        "created_at": "2026-12-05T15:20:15Z",
-        "story_text": "Hi HackerNews, I&#x27;m the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel in userspace. It supports standard OCI containers, dind, and local k3s clusters, and provides a docker cli-style standalone CLI (rungvx), an embeddable Go library, and a desktop GUI for macOS and Windows (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;ironpark&#x2F;gvx-desktop\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;ironpark&#x2F;gvx-desktop</a>) . I paid special attention to minimizing drift from gVisor and designed the architecture for easy maintenance while tracking upstream. Any feedback is welcome.",
-        "ai_keywords": [],
-        "platform_smell": [],
-        "ai_score": 0
       }
     ],
     "product_hunt": [],
     "civitai_flux": [
       {
-        "is_flux": true,
-        "id": 151333658,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2e51eff4-94b6-4f50-a81c-89020eec7134/original=true/2e51eff4-94b6-4f50-a81c-89020eec7134.jpeg",
-        "posted_at": "2026-12-06T11:51:11.913Z",
-        "username": "NJordan",
+        "is_flux": false,
+        "id": 151434343,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fafb9a17-b3e4-4375-83d4-c7e7dd7c648d/original=true/fafb9a17-b3e4-4375-83d4-c7e7dd7c648d.jpeg",
+        "posted_at": "2026-12-07T10:14:41.672Z",
+        "username": "EannDelacroix",
         "model_version_id": null,
-        "model_name": "flux_dev",
-        "base_model": "Flux.1 D",
+        "model_name": null,
+        "base_model": "Krea 2 Turbo",
         "stats": {
-          "likes": 30,
-          "hearts": 13,
-          "comments": 0
+          "likes": 182,
+          "hearts": 45,
+          "comments": 3
         },
         "meta": {
-          "prompt": "<lora:ck-Neurocore-Realistic-Cyborgs:1> in the style of ck-ncr, eye contact with an elegant petite young teen girl cyborg robot looking bashfully over her shoulder, full body portrait, white ceramic material, skeletal robotic body with mechanical parts, innocent and childlike, translucent white skin, blue eyes, red hair, Sci-fi movie (style by George Shaw), shallow depth of field, vignette, (Fujicolor Superia X-TRA 400), looking at the camera, vantablack, NixPort, lora:- Flux1 - vanta_black_V2.0:.6> <lora:neeeg_f1:-.5> <lora:NixPort_style_for_semi-real_upper_body_portrait:.8>",
+          "prompt": "DARKWERKS, gothic, dark fantasy, detailed brushwork, oil painting, A gigantic wingless dragon-like creature with an elongated serpentine body constructed entirely from overlapping plates of polished black obsidian. Its anatomy is angular and skeletal, with an extraordinarily long neck, narrow ribcage and massive clawed forelimbs. Its head is completely faceless, resembling a smooth elongated stone mask with only a narrow vertical fissure glowing with faint silver light. Hundreds of thin crystalline spikes extend backward from its skull and spine, creating the appearance of a crown made from shattered black glass. Its tail is exceptionally long and terminates in a cluster of enormous jagged crystal blades. The creature's body is covered in intricate geometric fractures, with tiny silver reflections appearing along the sharp edges of its armor. Its enormous silhouette coils around a ruined fortress, almost blending into the surrounding darkness. An ancient and silent guardian of an abandoned kingdom, seemingly carved from the void itself. Monochromatic black and gunmetal palette, subtle silver reflections, monumental composition, richly textured dark oil painting.",
           "negative_prompt": null,
-          "sampler": "Euler",
-          "steps": 25,
+          "sampler": "euler",
+          "steps": 8,
           "cfg_scale": 1,
-          "seed": 2062286499,
-          "width": 896,
-          "height": 1152,
+          "seed": 855038163,
+          "width": 1376,
+          "height": 768,
           "clip_skip": null
         },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2e51eff4-94b6-4f50-a81c-89020eec7134/original=true/2e51eff4-94b6-4f50-a81c-89020eec7134.jpeg",
-        "local_file": "151333658.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": true,
-        "id": 151344923,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c8b0ea4c-1f78-462a-b2a6-bc6ff112ceed/original=true/c8b0ea4c-1f78-462a-b2a6-bc6ff112ceed.jpeg",
-        "posted_at": "2026-12-06T14:29:39.085Z",
-        "username": "Empta",
-        "model_version_id": null,
-        "model_name": "flux3_image_klein_base_bf16",
-        "base_model": "Flux.3 Klein",
-        "stats": {
-          "likes": 20,
-          "hearts": 11,
-          "comments": 0
-        },
-        "meta": {
-          "prompt": "Preserve the original composition and expressions of this humorous hand-painted anime illustration. Blonde adult elf girl in a golden-yellow Adidas hoodie with exactly three continuous black sleeve stripes, black pleated skirt and black tights, holding an empty metal lunchbox with crumbs. Exaggerated deadpan rectangular half-lidded white eyes, tiny black pupils, sideways glance, slightly open mouth, sweat drop. Beside her a large fluffy Caucasian Shepherd dog with beige gray fur, dark muzzle, smug half-lidded eyes, tongue licking lips and food crumbs, golden sparkle symbols. Paw-print backpack and thermos, wildflower meadow, richly painted sunset sky, visible gouache brushwork, preserve original colors, shapes, comedic expressions and fine textures.",
-          "negative_prompt": null,
-          "sampler": "Euler",
-          "steps": 50,
-          "cfg_scale": 3,
-          "seed": 987654,
-          "width": 3840,
-          "height": 2160,
-          "clip_skip": null
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c8b0ea4c-1f78-462a-b2a6-bc6ff112ceed/original=true/c8b0ea4c-1f78-462a-b2a6-bc6ff112ceed.jpeg",
-        "local_file": "151344923.jpeg",
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fafb9a17-b3e4-4375-83d4-c7e7dd7c648d/original=true/fafb9a17-b3e4-4375-83d4-c7e7dd7c648d.jpeg",
+        "local_file": "151434343.jpeg",
         "license": {}
       },
       {
         "is_flux": false,
-        "id": 151315480,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/22ac1e14-1a14-4ef1-9ec8-d2a05b87a17d/original=true/22ac1e14-1a14-4ef1-9ec8-d2a05b87a17d.jpeg",
-        "posted_at": "2026-12-06T07:19:10.707Z",
-        "username": "RisingV",
-        "model_version_id": null,
-        "model_name": "krea2TurboOfficialComfy_krea2RawInt8Convrot",
-        "base_model": "Krea 2",
-        "stats": {
-          "likes": 183,
-          "hearts": 52,
-          "comments": 8
-        },
-        "meta": {
-          "prompt": "Grith art style, SumiInk, a very wide shot of a very thin stone bow across a dark abyss. On the bow is standing Gandalf viewed from behind in a three quarter view, wearing a grey cloak an a large wizard hat, he is holding a sword in one hand and a mage staff in the other hand. Facing him on the far side of the bridge is a Balrog, a giant demon like creature of shadows and flames, with large horns protruding from the sides of it's head.,",
-          "negative_prompt": null,
-          "sampler": "Euler",
-          "steps": 10,
-          "cfg_scale": 1,
-          "seed": 580236961857038,
-          "width": 2016,
-          "height": 1152,
-          "clip_skip": null
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/22ac1e14-1a14-4ef1-9ec8-d2a05b87a17d/original=true/22ac1e14-1a14-4ef1-9ec8-d2a05b87a17d.jpeg",
-        "local_file": "151315480.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": false,
-        "id": 151312029,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2f169c8e-39f6-4d3f-a00e-66494906489c/original=true/2f169c8e-39f6-4d3f-a00e-66494906489c.jpeg",
-        "posted_at": "2026-12-06T06:30:59.001Z",
-        "username": "KONI22NIANAKY",
-        "model_version_id": null,
-        "model_name": "One obsession_animaV5turbo",
-        "base_model": "Anima",
-        "stats": {
-          "likes": 150,
-          "hearts": 49,
-          "comments": 6
-        },
-        "meta": {
-          "prompt": "masterpiece,best quality, absurdres, newest, very aesthetic, amazing quality,highres,sensitive,  ultra refined anime aesthetics, breathtaking dreamlike anime illustration, \n@piratescat01, @michiking, @yoneyama_Mai, @cogecha, \nblending, ink splash, panoramic view, dynamic feel, dynamic scene, monochrome, \n1girls, shirakami fubuki \\(1st costume\\), fox ears, animal ear fluff, no extra ears,\ndouble fox shadow puppet, hands up,  head tilt, open mouth, smile, looking at viewer,  \nprofile, dutch angle,",
-          "negative_prompt": "text, error, worst quality, low quality, signature, watermark, username, artist name, lowres, censor",
-          "sampler": "Heun",
-          "steps": 30,
-          "cfg_scale": 4,
-          "seed": 467761155842764,
-          "width": 832,
-          "height": 1216,
-          "clip_skip": 2
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2f169c8e-39f6-4d3f-a00e-66494906489c/original=true/2f169c8e-39f6-4d3f-a00e-66494906489c.jpeg",
-        "local_file": "151312029.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": false,
-        "id": 151336667,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9e34b42d-90ab-4ce3-b584-a071934ca44d/original=true/9e34b42d-90ab-4ce3-b584-a071934ca44d.jpeg",
-        "posted_at": "2026-12-06T12:38:14.529Z",
+        "id": 151452685,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cbd79a65-0cde-4a52-bfa4-856f653a9bae/original=true/cbd79a65-0cde-4a52-bfa4-856f653a9bae.jpeg",
+        "posted_at": "2026-12-07T14:34:44.429Z",
         "username": "Trophym",
         "model_version_id": null,
         "model_name": null,
         "base_model": "Krea 2 Turbo",
         "stats": {
-          "likes": 137,
-          "hearts": 31,
-          "comments": 2
+          "likes": 172,
+          "hearts": 38,
+          "comments": 6
         },
         "meta": {
-          "prompt": "DEADCHROME, graphic illustration, painterly brushwork, ink splatters, in the style of Ashley Wood, oil painting, charcoal-like shading, weathered mute colors, rough ink sketch, digital layers, expressionism, ArsMJStyle, Colored pencil hyperdetailed realism,, YFG-Fwshn A highly realistic painterly digital illustration in the style of a spectacular 1990s American comic-book cover. Expressive brushwork, rich layered pigments, energetic dry-brush textures, dramatic composition and sophisticated cinematic nighttime lighting. Depict an attractive woman, aged twenty-seven to twenty-nine, relaxing alone on the terrace of a luxurious, modern penthouse that towers over a vast city. She has long, thick, naturally wavy dark-chestnut hair, fair skin, and refined, expressive facial features. Her expression is pensive and serene, with a subtle, confident smile. She wears an elegant, emerald-green silk dress with thin straps that gently hugs her figure, complemented by understated gold jewelry. She is barefoot. The woman is seated at the edge of the roof. In one hand, she holds a low crystal glass containing a refreshing drink, while her other hand rests on the edge of a chair. Her head is turned toward the city skyline—she appears to be savoring the quiet, far removed from the evening’s commotion. Composition and angle: a wide, cinematic three-quarter shot, captured from a vantage point slightly below the level of the terrace furniture. The frame encompasses the edge of the roof and the woman’s entire figure. Position her in the right third of the frame, leaving the left side open to reveal an impressive panoramic view of the city. The soft, fluid curves of her form contrast with the sharp, geometric lines of the modern architecture. On the terrace, there is a low, sculptural coffee table, several large potted plants, a cashmere throw draped casually aside, and subtle architectural lighting. A transparent glass parapet separates the terrace from the sprawling metropolis below. Far below, illuminated streets form slender golden lines amidst dark skyscrapers. In the distance, a swimming pool glimmers on a rooftop, casting a soft, bluish glow. The lighting and color palette feature a deep night sky, cool turquoise highlights reflecting off glass structures, and the warm, golden lights of the city. Soft, diffused light on the terrace illuminates the woman’s face and her luxurious emerald silk gown, while cool reflections of the night sky play across her hair. Deep shadows and carefully calculated reflections evoke the atmosphere of a high-end cinematic composition. The level of detail—in her face, hair, hands, and silk dress—is exceptional. The urban landscape in the background is rendered with greater atmospheric abstraction, using broad, expressive brushstrokes punctuated by pinpoints of light. The technique employs confident painterly strokes, layered pigments, textures created via a \"dry brush\" approach, and profound tonal depth. The work features exquisite, realistic anatomy, a natural and relaxed pose, convincing hands and feet, refined facial features, a sophisticated aesthetic reminiscent of high-fashion editorial spreads, and a rich, hand-crafted texture.",
+          "prompt": "DEADCHROME, graphic illustration, painterly brushwork, ink splatters, in the style of Ashley Wood, oil painting, charcoal-like shading, weathered mute colors, rough ink sketch, digital layers, expressionism, ArsMJStyle, Colored pencil hyperdetailed realism,, YFG-Fwshn, wide shot:1.2 atmospheric digital painting, cinematic concept art, angular painterly brushwork, geometric abstraction, fragmented color masses, broad gestural strokes, deep graphic shadows, layered painterly forms, restrained color palette, selective illumination, monumental compositions, atmospheric perspective, surreal imagery Wide shot, a sinister Night Goblin Shaman, full body, centered, surrounded by empty space studio-style portrait of the character.\nof A character illustration of the same Night Goblin Shaman . Preserve his distinctive appearance: oversized hooked nose, deep-set eyes, crooked toothy grin, long pointed ears, hunched wiry body and enormous ragged hood partially concealing his face. His clothing is covered with bizarre tribal ornaments, dangling talismans, crude trophies and strange ritual charms. The goblin shaman is performing a powerful and unpredictable magical ritual. He stands with his legs planted firmly apart, his body twisted in an energetic casting pose. One arm is thrust high into the air, fingers spread into an intricate magical gesture, while the other extends forward, directing the spell toward an unseen enemy. His face is contorted in an ecstatic, slightly insane expression, mouth open in a wild incantation, eyes wide with sinister excitement. An enormous supernatural manifestation erupts around his raised hand: twisting streams of chaotic magical energy, strange spectral faces, spiraling arcane symbols and bizarre ghostly shapes. The magical phenomenon appears unstable and unruly, as if the shaman himself barely controls the forces he has unleashed. His hood and dangling charms are swept by the magical turbulence. His crooked ritual staff lies nearby, surrounded by scattered mushrooms, roots and peculiar ritual objects. The scene should convey the unpredictable nature of goblin magic: dangerous, theatrical, grotesque and darkly humorous. The shaman must remain clearly visible and visually dominant, with his face, hands and casting gesture receiving the greatest attention.  Dynamic three-quarter composition, full-body character illustration, powerful readable casting gesture, unmistakable character silhouette, highly detailed focal figure, spontaneous traditional illustration energy. No additional characters, no text, no decorative frame.",
           "negative_prompt": null,
           "sampler": "euler",
           "steps": 8,
           "cfg_scale": 1,
-          "seed": 981959618,
+          "seed": 256049201,
           "width": 832,
           "height": 1248,
           "clip_skip": null
         },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9e34b42d-90ab-4ce3-b584-a071934ca44d/original=true/9e34b42d-90ab-4ce3-b584-a071934ca44d.jpeg",
-        "local_file": "151336667.jpeg",
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cbd79a65-0cde-4a52-bfa4-856f653a9bae/original=true/cbd79a65-0cde-4a52-bfa4-856f653a9bae.jpeg",
+        "local_file": "151452685.jpeg",
         "license": {}
       },
       {
         "is_flux": false,
-        "id": 151309925,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dbdde8b6-96a9-4f7b-8b98-52f0edf678e7/original=true/dbdde8b6-96a9-4f7b-8b98-52f0edf678e7.jpeg",
-        "posted_at": "2026-12-06T05:57:10.975Z",
-        "username": "Kateb_VonShoat",
-        "model_version_id": null,
-        "model_name": null,
-        "base_model": null,
-        "stats": {
-          "likes": 128,
-          "hearts": 37,
-          "comments": 0
-        },
-        "meta": {
-          "prompt": "lolxd",
-          "negative_prompt": "no yuri auto tagger they are sisters sharing a cupcake!",
-          "sampler": null,
-          "steps": null,
-          "cfg_scale": null,
-          "seed": null,
-          "width": 936,
-          "height": 1679,
-          "clip_skip": null
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/dbdde8b6-96a9-4f7b-8b98-52f0edf678e7/original=true/dbdde8b6-96a9-4f7b-8b98-52f0edf678e7.jpeg",
-        "local_file": "151309925.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": false,
-        "id": 151315775,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e9683706-b54f-4559-b752-7ec9066d86ad/original=true/e9683706-b54f-4559-b752-7ec9066d86ad.jpeg",
-        "posted_at": "2026-12-06T07:24:49.935Z",
-        "username": "Stolentime",
+        "id": 151442361,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9fc694e6-de89-4bac-abbf-bec42ad3d3a2/original=true/9fc694e6-de89-4bac-abbf-bec42ad3d3a2.jpeg",
+        "posted_at": "2026-12-07T12:45:00.000Z",
+        "username": "lightyagami_",
         "model_version_id": null,
         "model_name": null,
         "base_model": "Krea 2 Turbo",
         "stats": {
-          "likes": 125,
-          "hearts": 27,
-          "comments": 5
+          "likes": 156,
+          "hearts": 51,
+          "comments": 0
         },
         "meta": {
-          "prompt": "masterpiece, best quality, very aesthetic, ektachrome fade film, \nA moody, atmospheric landscape of a misty wetland or marsh at dusk. The foreground is filled with dark green vegetation and numerous small white flowers, resembling cotton grass. Pools of water reflect the overcast sky. In the mid-ground, a line of dark trees stands silhouetted against the fog, and a flock of white birds flies in the distance. The color palette is cool, dominated by blues, greens, and greys. Artwork in a painterly digital style that blends crisp line work with soft, blended color fills, impressionistic texture, serene mood.",
+          "prompt": "masterpiece, analog-digital hybrid art, a gigantic translucent flower disintegrating into magnetic tape ribbons, petals stretched into horizontal VHS tracking lines, distorted botanical anatomy, chromatic aberration, deep cobalt shadows, faded film exposure, floating pixel fragments, heavy 35mm grain, surreal museum composition",
           "negative_prompt": "(2d ,Illustration, drawing, cartoon, animation, anima, painting:1.4)",
           "sampler": "euler",
           "steps": 8,
           "cfg_scale": 1,
-          "seed": 1050666792,
+          "seed": 1815329544,
           "width": 832,
           "height": 1248,
           "clip_skip": null
         },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e9683706-b54f-4559-b752-7ec9066d86ad/original=true/e9683706-b54f-4559-b752-7ec9066d86ad.jpeg",
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9fc694e6-de89-4bac-abbf-bec42ad3d3a2/original=true/9fc694e6-de89-4bac-abbf-bec42ad3d3a2.jpeg",
+        "local_file": "151442361.jpeg",
         "license": {}
       },
       {
         "is_flux": false,
-        "id": 151352633,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b4543119-45e2-4a12-9fe5-e6900d679e49/original=true/b4543119-45e2-4a12-9fe5-e6900d679e49.jpeg",
-        "posted_at": "2026-12-06T16:07:36.193Z",
-        "username": "Rick13972",
+        "id": 151441140,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/57ca969c-67d3-485e-ad4d-af8ef80af52b/original=true/57ca969c-67d3-485e-ad4d-af8ef80af52b.jpeg",
+        "posted_at": "2026-12-07T11:44:50.375Z",
+        "username": "Adel_AI",
         "model_version_id": null,
-        "model_name": "kromaKrea2_opd",
-        "base_model": "Krea 2 Turbo",
+        "model_name": "Kreamania_v9_mxfp8",
+        "base_model": "Krea 2",
         "stats": {
-          "likes": 126,
-          "hearts": 26,
-          "comments": 1
-        },
-        "meta": {
-          "prompt": "An enormous abandoned Gothic cathedral rising from a dark flooded landscape, its lower arches submerged beneath still black water. A lone hooded traveler stands on a narrow broken bridge in the foreground, seen from behind, holding a small lantern. Above the cathedral, a pale enormous moon is partially obscured by turbulent clouds.  The architecture is rendered with believable structural detail, weathered stone surfaces and realistic spatial depth. The surrounding sky and water dissolve into expressive dry-brush streaks, broken ink marks and loose gestural charcoal textures. Reflections fragment into irregular vertical pigment trails.  Expressive atmospheric realism, neo-noir fantasy painting, loose crosshatching in deep shadows, fragmented brush edges, rough charcoal contours, selective painterly abstraction around the environment.  Palette of deep indigo, slate blue, oxidized silver, muted ochre and restrained rust red. Quiet monumental atmosphere, strong negative space, imperfect painterly framing.",
-          "negative_prompt": null,
-          "sampler": "Euler",
-          "steps": 8,
-          "cfg_scale": 1,
-          "seed": 709928186334860,
-          "width": 1256,
-          "height": 1672,
-          "clip_skip": 1
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b4543119-45e2-4a12-9fe5-e6900d679e49/original=true/b4543119-45e2-4a12-9fe5-e6900d679e49.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": false,
-        "id": 151320028,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/aaa3973a-1e37-4411-ab8a-19fc2afb0f7f/original=true/aaa3973a-1e37-4411-ab8a-19fc2afb0f7f.jpeg",
-        "posted_at": "2026-12-06T08:32:46.845Z",
-        "username": "Lady_Luminous",
-        "model_version_id": null,
-        "model_name": null,
-        "base_model": "Krea 2 Turbo",
-        "stats": {
-          "likes": 113,
-          "hearts": 26,
-          "comments": 0
-        },
-        "meta": {
-          "prompt": "A breathtaking cinematic fantasy fine art scene of an extraordinarily tiny winter fairy sleeping peacefully beneath a cluster of enormous white snowdrop flowers in a secluded woodland at the end of winter. Intimate ground-level macro composition, viewed from a slightly elevated three-quarter angle, emphasizing the fairy's delicate miniature scale against the towering flowers. The beautiful little fairy lies curled up on a soft bed of moss and fallen leaves, her long silvery-white hair flowing gently around her face. She wears an exquisite ivory-white dress made of delicate translucent flower petals, while her petite butterfly wings shimmer with tiny frost crystals. Above her, magnificent snowdrops bend gracefully downward, their luminous white bell-shaped blossoms forming a natural shelter. A small fluffy robin with a warm rust-red breast rests quietly beside her, appearing almost enormous in comparison. Delicate snowflakes cover the surrounding moss, slender stems and emerging green leaves. Soft champagne-golden morning light filters through the winter forest, illuminating the translucent petals and creating sparkling highlights on the frost. Restrained palette of pearl white, icy blue, silver gray, muted sage green and warm ivory. Photorealistic fantasy macro photography blended with refined cinematic storybook realism, exquisite botanical details, realistic feather textures, delicate translucent wings, intricate frost crystals, soft diffused backlighting, shallow depth of field, atmospheric winter mist, enchanting serenity and fragile ethereal beauty, award winning, a breathtaking masterpiece",
-          "negative_prompt": null,
-          "sampler": "euler",
-          "steps": 8,
-          "cfg_scale": 1,
-          "seed": 1398840189,
-          "width": 832,
-          "height": 1248,
-          "clip_skip": null
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/aaa3973a-1e37-4411-ab8a-19fc2afb0f7f/original=true/aaa3973a-1e37-4411-ab8a-19fc2afb0f7f.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": false,
-        "id": 151346498,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/099560c3-19da-44a3-8b6d-48ccbff86150/original=true/099560c3-19da-44a3-8b6d-48ccbff86150.jpeg",
-        "posted_at": "2026-12-06T14:51:54.651Z",
-        "username": "Daalis",
-        "model_version_id": null,
-        "model_name": "mossImage_sft_pruned_int8",
-        "base_model": "MOSS Image",
-        "stats": {
-          "likes": 98,
-          "hearts": 28,
+          "likes": 159,
+          "hearts": 29,
           "comments": 2
         },
         "meta": {
-          "prompt": "A girl with bright orange hair is leaning against a windowsill, staring dreamily at the cityscape outside. Her chin rests on her hand, and her expression is wistful and introspective. She’s wearing a chunky knit sweater in pale blue, with her sleeves pulled over her hands. The background shows the blurred outline of a city at sunset, with soft orange and purple hues filling the sky. The lighting is warm and cinematic, creating a calm and reflective mood.\nDecayDaal",
-          "negative_prompt": "worst quality, lowres,",
-          "sampler": "er_sde",
-          "steps": 25,
-          "cfg_scale": 4,
-          "seed": 474341631186324,
-          "width": 832,
-          "height": 1248,
-          "clip_skip": null
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/099560c3-19da-44a3-8b6d-48ccbff86150/original=true/099560c3-19da-44a3-8b6d-48ccbff86150.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": false,
-        "id": 151312261,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5372ffc6-d1ff-44a5-af75-2472e25a2892/original=true/5372ffc6-d1ff-44a5-af75-2472e25a2892.jpeg",
-        "posted_at": "2026-12-06T06:35:22.642Z",
-        "username": "giminic",
-        "model_version_id": null,
-        "model_name": "Krea2Turbo.safetensors",
-        "base_model": "Krea 2 Turbo",
-        "stats": {
-          "likes": 94,
-          "hearts": 28,
-          "comments": 3
-        },
-        "meta": {
-          "prompt": "A small, shy bunny gently leaning its head against a human knee in denim jeans while resting on a soft knitted blanket. The light is very soft and diffused, suggesting late afternoon indoors. The focus is entirely on the tender connection between the pet and the owner (only hands/lap visible). Style: Soft pastel anime, extremely gentle shading, emotional depth, minimalist background. Camera: Close-up shot, focusing on the texture of the fur and the warmth of the moment.\n Style: 1990s anime style, hand-painted cel animation, vintage OVA aesthetic, painterly gouache background, bold ink outlines, cinematic lighting, subtle film grain,  <lora:Duchesse_Style_krea2_epoch_7.safetensors:0.5> <lora:NV_KR2_Vantheon_epoch_10.safetensors:0.5> <lora:krea2_ta86-supercel94_01.safetensors:0.5>",
-          "negative_prompt": null,
-          "sampler": "Euler",
+          "prompt": "Bradhamel art style. A close-up portrait of a pale-skinned woman with white hair, glowing red eye makeup and subtle freckles, illuminated by a warm orange light from beneath her translucent, layered scarf that has faint digital text and a circular logo on its edge, set against a cool blue background with floating pink particles near her face, capturing an intense, cyberpunk aesthetic with soft focus and dramatic chiaroscuro lighting.",
+          "negative_prompt": "unknown",
+          "sampler": "er_sde_simple",
           "steps": 10,
           "cfg_scale": 1,
-          "seed": 809213275884070,
-          "width": 1856,
-          "height": 2304,
+          "seed": 7906789290809254,
+          "width": 1028,
+          "height": 1274,
           "clip_skip": null
         },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5372ffc6-d1ff-44a5-af75-2472e25a2892/original=true/5372ffc6-d1ff-44a5-af75-2472e25a2892.jpeg",
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/57ca969c-67d3-485e-ad4d-af8ef80af52b/original=true/57ca969c-67d3-485e-ad4d-af8ef80af52b.jpeg",
+        "local_file": "151441140.jpeg",
         "license": {}
       },
       {
         "is_flux": false,
-        "id": 151317298,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b972f5af-e011-4842-aa92-25d9d59e7118/original=true/b972f5af-e011-4842-aa92-25d9d59e7118.jpeg",
-        "posted_at": "2026-12-06T07:46:37.091Z",
-        "username": "Lady_Luminous",
-        "model_version_id": null,
-        "model_name": null,
-        "base_model": "Krea 2 Turbo",
-        "stats": {
-          "likes": 83,
-          "hearts": 19,
-          "comments": 0
-        },
-        "meta": {
-          "prompt": "A breathtaking expressive Post-Impressionist oil painting of a secluded Mediterranean hillside village transformed into an enchanting winter wonderland beneath an extraordinary swirling starry night sky. Wide horizontal composition, with a charming cluster of small rustic stone houses nestled among gently rolling snow-covered hills. Their weathered ivory walls and terracotta-tiled roofs are blanketed in soft, freshly fallen snow, while warm golden light glows from their little windows, creating a beautiful contrast against the deep blue winter night.Three magnificent towering cypress trees dominate the foreground, their elegant dark emerald silhouettes rising dramatically toward the celestial sky. Their slender branches are delicately dusted with snow, and their richly textured foliage is painted in deep forest green, midnight teal and dark ultramarine, with expressive swirling brushstrokes echoing the movement of the heavens.\nA narrow winding pathway curves gracefully through the snowy hills toward the village, its soft contours illuminated by subtle reflections of golden window light. Snow-covered stone walls, a few bare winter trees and gently undulating fields create a harmonious landscape of luminous ivory, pale icy blue, muted turquoise and delicate lavender shadows.Above the village unfolds an extraordinary celestial spectacle. The immense winter sky is filled with magnificent swirling clouds, enormous luminous spiral galaxies and countless radiant golden stars. Thick, rhythmic brushstrokes of deep cobalt blue, ultramarine, midnight sapphire and turquoise sweep dramatically across the heavens, creating a breathtaking sense of cosmic movement.A brilliant golden moon glows among the swirling stars, its warm amber halo illuminating the snow-covered rooftops and distant hills. The moonlight casts delicate champagne highlights across the pristine snow, while the deepest shadows shimmer with rich indigo and cool violet tones.Far along the distant horizon, a small flock of dark birds flies gracefully across the luminous winter sky, their delicate silhouettes adding subtle movement and depth.The entire landscape feels intimate, nostalgic and profoundly peaceful, while the spectacular celestial sky radiates extraordinary energy and emotion. The contrast between the quiet snow-covered village and the magnificent swirling cosmos creates a captivating harmony of stillness and movement.\nSophisticated luminous palette of deep cobalt blue, rich ultramarine, midnight sapphire, icy turquoise, snow white, soft lavender, dark emerald and radiant golden yellow.\nTraditional Post-Impressionist oil painting, rich expressive layered oil pigments, magnificent thick sculptural impasto, bold palette knife textures, energetic directional rushwork, swirling rhythmic contours, exquisitely textured snow, luminous golden glazing, strong complementary color contrasts, visible canvas grain, painterly atmospheric depth, poetic winter melancholy, extraordinary celestial movement, museum-quality fine art, award winning, a breathtaking masterpiece",
-          "negative_prompt": null,
-          "sampler": "euler",
-          "steps": 8,
-          "cfg_scale": 1,
-          "seed": 1311038349,
-          "width": 1376,
-          "height": 768,
-          "clip_skip": null
-        },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b972f5af-e011-4842-aa92-25d9d59e7118/original=true/b972f5af-e011-4842-aa92-25d9d59e7118.jpeg",
-        "license": {}
-      },
-      {
-        "is_flux": false,
-        "id": 151360306,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f058ab7d-6c48-4212-b85c-9d074a1cab61/original=true/f058ab7d-6c48-4212-b85c-9d074a1cab61.jpeg",
-        "posted_at": "2026-12-06T19:00:00.000Z",
+        "id": 151461097,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bd59ea22-8d62-42a6-b843-c8e02c189cff/original=true/bd59ea22-8d62-42a6-b843-c8e02c189cff.jpeg",
+        "posted_at": "2026-12-07T19:00:00.000Z",
         "username": "Cinnadust",
         "model_version_id": null,
         "model_name": null,
         "base_model": "OpenAI",
         "stats": {
-          "likes": 71,
-          "hearts": 20,
-          "comments": 9
+          "likes": 129,
+          "hearts": 42,
+          "comments": 13
         },
         "meta": {
-          "prompt": "amazing details, extreme close-up, high-quality HD, shot on a Sony A7R IV, 50mm f/1.8 lens, a professional real-life photograph of a centered snowflake, which is the focus as it falls horizontally, on it's side like a small platform. A snow fairy and her kitty are sitting on the edge of a photorealistic snowflake, overlooking the beautiful Christmas lights below, as the snowflake slowly falls. Multiple other snowflakes fall alongside, in soft gradient neon colors. The fairy's expression is filled with wonder and awe. Her eyes are filled with amazement and awe. Atmospheric lighting. atmosphere is both breathtaking and stunning. The fairy is a flat 2D sketch hand-drawn with sidewalk chalk, made to look like a scribbled adorable piece of sidewalk art.",
+          "prompt": "highly detailed, high quality breathtaking double exposure hand-drawn colored pencil sketch of a featureless minimalistic outline of an adorable chibi kawaii-style fox silhouette. Adorable cute fox face. Hiding/Peeking out from over an autumn themed fall leaf covered log. Within the silhouette is a scene, depicting a wintery Christmas themed woods with a frozen creek. The vibrant colors and textures contrast against the dark backdrop with realistic paper cutout trees and stars. The log is photorealistic. The fox's fur is white",
           "negative_prompt": null,
           "sampler": null,
           "steps": null,
@@ -1524,63 +1564,289 @@
           "height": 6144,
           "clip_skip": null
         },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f058ab7d-6c48-4212-b85c-9d074a1cab61/original=true/f058ab7d-6c48-4212-b85c-9d074a1cab61.jpeg",
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bd59ea22-8d62-42a6-b843-c8e02c189cff/original=true/bd59ea22-8d62-42a6-b843-c8e02c189cff.jpeg",
+        "local_file": "151461097.jpeg",
         "license": {}
       },
       {
         "is_flux": false,
-        "id": 151315774,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/89bdc1be-9a14-4352-ba14-88f085412da5/original=true/89bdc1be-9a14-4352-ba14-88f085412da5.jpeg",
-        "posted_at": "2026-12-06T07:24:49.935Z",
-        "username": "Stolentime",
+        "id": 151460382,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c3187db9-99e5-47c4-ab62-e94c418ad28a/original=true/c3187db9-99e5-47c4-ab62-e94c418ad28a.jpeg",
+        "posted_at": "2026-12-07T19:00:00.000Z",
+        "username": "Cinnadust",
+        "model_version_id": null,
+        "model_name": null,
+        "base_model": "OpenAI",
+        "stats": {
+          "likes": 137,
+          "hearts": 34,
+          "comments": 10
+        },
+        "meta": {
+          "prompt": "amazing details, high-quality HD, shot on a Sony A7R IV, 50mm f/1.8 lens, a professional real-life photograph of a photorealistic snowman on a hill under the setting sun as falling snow filled with sparkles drifts in the air, causing a beautiful silvery white bokeh effect. The sun resembling a silhouetted snowflake. Two chibi kawaii-style cats can be seen putting the top hat on the snowman. One of the cats is sitting on the shoulders of the other in order to get enough height to place the top hat. Both cats wear a winter hat, scarf, thick sweaters, mittens, snow pants, and boots. The lower cats' expression is cute but straining to keep the other cat hoisted up. The upper cats' expression is cute and joyous as they place the top hat on the snowmans head. The winter magic and cute atmosphere are captured perfectly. Both cats are flat 2D hand-drawn sketches drawn with colored gel pen and thick linework, everything else is entirely photorealistic.",
+          "negative_prompt": null,
+          "sampler": null,
+          "steps": null,
+          "cfg_scale": null,
+          "seed": null,
+          "width": 3456,
+          "height": 6144,
+          "clip_skip": null
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c3187db9-99e5-47c4-ab62-e94c418ad28a/original=true/c3187db9-99e5-47c4-ab62-e94c418ad28a.jpeg",
+        "local_file": "151460382.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151459424,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6749646b-b4a4-48f1-8be5-06957e6d903e/original=true/6749646b-b4a4-48f1-8be5-06957e6d903e.jpeg",
+        "posted_at": "2026-12-07T16:05:43.835Z",
+        "username": "Rick13972",
+        "model_version_id": null,
+        "model_name": "krea2TurboOfficialComfy_krea2TurboFp8",
+        "base_model": "Krea 2 Turbo",
+        "stats": {
+          "likes": 127,
+          "hearts": 39,
+          "comments": 8
+        },
+        "meta": {
+          "prompt": "A moody atmospheric digital painting with expressive painterly shading, loose gestural brushstrokes, and richly textured surfaces. Visible dry-brush textures, scattered speckles, broken pigment marks, and subtle canvas grain create an organic, impressionistic quality.\n\nA rain-lashed ancient mountain river harbor, immersed in a haunting atmosphere of solitude and quiet mystery. A restrained, predominantly misty indigo, deep teal, and desaturated blue-green palette establishes the cold, melancholic mood, punctuated by sparse accents of glowing vermilion and muted amber.\n\nWide cinematic composition, viewed from a low, eye-level perspective across a shallow rain-rippled river. The lower third is occupied by dark wet stones and a weathered stone landing, their surfaces catching fragmented reflections of distant lantern light.\n\nIn the left-center foreground, a sleek, weathered wooden ferry rests quietly beside the dock. A single warm vermilion paper lantern hangs from its stern, glowing softly through the rain, its reflection breaking into shimmering streaks across the dark water. On the right, a solitary traveler wearing a broad bamboo hat and a long flowing cloak walks away along the rain-soaked pier, their figure reduced to a striking dark silhouette, partially dissolving into the surrounding mist.\n\nBeyond them, drifting layers of river fog obscure distant moored boats, where scattered golden-orange lanterns emerge as soft, blurred points of light. Towering cliffside wooden pagodas and ancient multi-tiered rooftops rise impossibly high in the background, forming a dense, dramatic vertical silhouette against a pale, washed-out cyan sky. Their intricate architectural forms are loosely suggested through overlapping dark shapes, fragmented brushwork, and atmospheric distortion rather than sharply defined details.\n\nStrong visual contrast between the monumental architecture and the tiny solitary traveler. The warm lanterns become the visual anchors within an otherwise cold, subdued landscape. Dreamlike atmospheric perspective, painterly abstraction, evocative negative space, cinematic depth, quiet desolation, and a sense of an ancient world suspended in time.",
+          "negative_prompt": null,
+          "sampler": "Euler",
+          "steps": 8,
+          "cfg_scale": 1,
+          "seed": 680113747405076,
+          "width": 1256,
+          "height": 1672,
+          "clip_skip": 1
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6749646b-b4a4-48f1-8be5-06957e6d903e/original=true/6749646b-b4a4-48f1-8be5-06957e6d903e.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151455079,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/54a7afeb-b595-4a69-892c-df22b8461e1b/original=true/54a7afeb-b595-4a69-892c-df22b8461e1b.jpeg",
+        "posted_at": "2026-12-07T15:06:36.343Z",
+        "username": "Alexander_Beltran",
+        "model_version_id": null,
+        "model_name": "krea2_turbo_fp8",
+        "base_model": "Krea 2 Turbo",
+        "stats": {
+          "likes": 129,
+          "hearts": 24,
+          "comments": 4
+        },
+        "meta": {
+          "prompt": "Surreal magical-realism macro fantasy photograph with pronounced 35mm analog film grain, shallow depth-of-field bokeh, subtle lens halation, and natural optical diffusion—shot with an 85mm macro lens from an eye-level medium close-up three-quarter side-profile perspective—capturing a miniature, intricately woven lace-and-embroidery figurine of a graceful adult woman seated atop a weathered antique wooden sewing machine table. Crafted entirely from delicate openwork crochet lace, fine cream silk threads, and rich crimson, ochre, and golden-amber yarn filigree, the delicate miniature figure tilts her head downward in serene concentration while holding a tiny silver sewing needle like a conductor's baton in her raised right hand, spinning a luminous, floating golden musical staff with glowing treble clef and musical notes out of golden thread into the air. Her swept-up cream-thread hair is crowned with tiny autumn maple leaves in burnt orange and crimson, with two dried maple leaves sprouting delicately from her shoulder, while her flowing embroidered gown cascades across the scratched dark oak tabletop right in front of the brushed-steel presser foot and needle assembly of a vintage black-and-silver sewing machine. Surrounding the table in soft-focus bokeh are warm autumn maple leaves and sunlit window beams casting shimmering golden dust motes across the room, with zero text overlays, zero watermarks, and zero icons. Warm directional golden sunlight streaming from the upper left illuminates the translucent lace filigree, glowing musical notes, metallic sewing machine parts, and rich autumn tones against soft nostalgic shadows. <lora:Krea_2_zidiusArt_Melancholy_v2:0.595555> <lora:HyperdetailedIllustrationKrea2Raw:0.852222> <lora:KGodRays:0.353334> <lora:RealisticSnapshotKrea2:0.78>",
+          "negative_prompt": null,
+          "sampler": "ER-SDE",
+          "steps": 11,
+          "cfg_scale": 1.1,
+          "seed": 2156850920,
+          "width": 1080,
+          "height": 1920,
+          "clip_skip": null
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/54a7afeb-b595-4a69-892c-df22b8461e1b/original=true/54a7afeb-b595-4a69-892c-df22b8461e1b.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151434114,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8625a15f-b74a-4bb1-8031-509f2eac66a4/original=true/8625a15f-b74a-4bb1-8031-509f2eac66a4.jpeg",
+        "posted_at": "2026-12-07T20:05:00.000Z",
+        "username": "Eiri17",
         "model_version_id": null,
         "model_name": null,
         "base_model": "Krea 2 Turbo",
         "stats": {
-          "likes": 67,
-          "hearts": 21,
-          "comments": 6
+          "likes": 111,
+          "hearts": 40,
+          "comments": 7
         },
         "meta": {
-          "prompt": "masterpiece, best quality, very aesthetic, ektachrome fade film, \nA majestic winter landscape featuring towering, snow-covered mountain peaks under a bright blue sky with fluffy white clouds. In the foreground, snow-laden pine trees stand on rocky outcrops. The mountains are rendered in cool shades of blue and white, with sharp, jagged ridges. The style is painterly with soft, blended brushstrokes. Artwork in a painterly digital style that blends crisp line work with soft, blended color fills, atmospheric perspective, serene winter mood.",
-          "negative_prompt": "(2d ,Illustration, drawing, cartoon, animation, anima, painting:1.4)",
+          "prompt": "A painterly dark fantasy illustration with expressive digital brushwork, textured color masses and a monumental sense of scale. An immense ancient black dragon with weathered obsidian scales and enormous torn wings soars above a golden wheat field at sunset. Its colossal silhouette dominates the upper two-thirds of the composition, partially obscuring the luminous golden clouds against a deep muted teal sky.\nA solitary traveler wearing a long dark coat stands in the distant field, seen from behind, appearing impossibly small beneath the creature. Tall golden wheat fills the immediate foreground, bending in the wind, with loose grains floating through the warm evening light.\nExtreme wide shot, distant viewpoint, environment-focused composition, dramatic scale contrast, atmospheric perspective, strong silhouette design, visible painterly brushstrokes, textured edges, muted teal and burnt gold color palette, cinematic chiaroscuro, poetic visual storytelling, expressive fantasy concept art, illustration reminiscent of a hand-painted fantasy book cover.",
+          "negative_prompt": "(deformed, distorted, disfigured), poorly drawn, bad anatomy, wrong anatomy, extra limb, missing limb, floating limbs, (mutated hands and fingers:1.4), disconnected limbs, out of frame, out of focus, blurry, low resolution, worse quality, low quality, jpeg artifacts, bad composition, ugly, tiling, texture artifacts, watermark, signature, orange skin, pale skin,",
           "sampler": "euler",
           "steps": 8,
           "cfg_scale": 1,
-          "seed": 873429195,
-          "width": 832,
-          "height": 1248,
+          "seed": 815330735,
+          "width": 1376,
+          "height": 2048,
           "clip_skip": null
         },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/89bdc1be-9a14-4352-ba14-88f085412da5/original=true/89bdc1be-9a14-4352-ba14-88f085412da5.jpeg",
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8625a15f-b74a-4bb1-8031-509f2eac66a4/original=true/8625a15f-b74a-4bb1-8031-509f2eac66a4.jpeg",
         "license": {}
       },
       {
         "is_flux": false,
-        "id": 151343667,
-        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/27fb6295-12b4-48ef-96a0-4d7c44ba54b8/original=true/27fb6295-12b4-48ef-96a0-4d7c44ba54b8.jpeg",
-        "posted_at": "2026-12-06T14:10:51.733Z",
-        "username": "Smorafina",
+        "id": 151446508,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/213a715c-43f2-4cc3-88c2-4a90927f2714/original=true/213a715c-43f2-4cc3-88c2-4a90927f2714.jpeg",
+        "posted_at": "2026-12-07T13:00:54.285Z",
+        "username": "sami9495201",
         "model_version_id": null,
-        "model_name": "Krea 2",
+        "model_name": "krea2_turbo_bf16_quant",
         "base_model": "Krea 2 Turbo",
         "stats": {
-          "likes": 66,
-          "hearts": 22,
+          "likes": 102,
+          "hearts": 36,
+          "comments": 0
+        },
+        "meta": {
+          "prompt": "An anime digital illustration, close-up from a high angle, purple screen glow in a dark cozy bedroom with fairy lights hung up. A young woman with pastel pink hair, wearing a hoodie and a gaming headset, sits in front of a screen, holding a gaming controller. She stares at the monitor with an excited smile. colorful purple pixels in tiny cubes, and star shapes pop out of the screen towards her and in the foreground.",
+          "negative_prompt": null,
+          "sampler": "Euler a",
+          "steps": 9,
+          "cfg_scale": 1,
+          "seed": 1113652119,
+          "width": 1024,
+          "height": 1536,
+          "clip_skip": null
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/213a715c-43f2-4cc3-88c2-4a90927f2714/original=true/213a715c-43f2-4cc3-88c2-4a90927f2714.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151479519,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4a27f33c-2937-4bff-a6ce-b483b4a6fcc6/original=true/4a27f33c-2937-4bff-a6ce-b483b4a6fcc6.jpeg",
+        "posted_at": "2026-12-07T20:42:49.525Z",
+        "username": "martinffm",
+        "model_version_id": null,
+        "model_name": null,
+        "base_model": "Krea 2 Turbo",
+        "stats": {
+          "likes": 96,
+          "hearts": 38,
+          "comments": 0
+        },
+        "meta": {
+          "prompt": "comic style, an adult woman in her early twenties, slim, very cute, very beautiful, with messy blonde hair with bangs and freckles sits on a wooden park bench on a sunny day, eating a sandwich with both hands and glancing sideways at a small black and tan dachshund sitting next to her on the bench, looking up at her sandwich hopefully. She wears a grey t-shirt with a faded print, a purple floral skirt, a bracelet, grey socks and brown boots. A paper bag rests on her lap, and her pink backpack with a teddy bear keychain and a bunny keychain sits beside her. Behind them lies a park with large leafy trees, flower beds, a fountain, a lamppost and people strolling, with a grand stone building in the distance under a blue sky with white clouds. Sunlight filters through the leaves, casting dappled shadows.",
+          "negative_prompt": null,
+          "sampler": "euler",
+          "steps": 8,
+          "cfg_scale": 1,
+          "seed": 1143636126,
+          "width": 1024,
+          "height": 1024,
+          "clip_skip": null
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4a27f33c-2937-4bff-a6ce-b483b4a6fcc6/original=true/4a27f33c-2937-4bff-a6ce-b483b4a6fcc6.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151462121,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0e6d138d-ed28-4a9b-b1fb-67e5ed88808c/original=true/0e6d138d-ed28-4a9b-b1fb-67e5ed88808c.jpeg",
+        "posted_at": "2026-12-07T16:48:20.341Z",
+        "username": "Rick13972",
+        "model_version_id": null,
+        "model_name": "krea2TurboOfficialComfy_krea2TurboFp8",
+        "base_model": "Krea 2 Turbo",
+        "stats": {
+          "likes": 92,
+          "hearts": 32,
+          "comments": 6
+        },
+        "meta": {
+          "prompt": "An endless, motionless black sea stretching beneath a suffocating blanket of murky teal fog. Far in the distance, the silhouette of a colossal rusted freighter dissolves into broad fields of charcoal black. Every porthole is dead except for one tiny cabin light glowing in faded amber near the bow. The surrounding sea mist seems to recoil from that single window, leaving a sharp, unnatural void in the air. A haunting sense that the ocean itself has stopped breathing. Haunting neo-noir atmosphere, sickly teal haze, muted amber accent, oppressive scale, extreme negative space, expressive painterly distortion, distressed paper texture, scratched charcoal and uneven pigment.",
+          "negative_prompt": null,
+          "sampler": "Euler",
+          "steps": 8,
+          "cfg_scale": 1,
+          "seed": 188625227426379,
+          "width": 1256,
+          "height": 1672,
+          "clip_skip": 1
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0e6d138d-ed28-4a9b-b1fb-67e5ed88808c/original=true/0e6d138d-ed28-4a9b-b1fb-67e5ed88808c.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151444586,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1b5b3c22-cf61-4c27-9340-ac0d73e59538/original=true/1b5b3c22-cf61-4c27-9340-ac0d73e59538.jpeg",
+        "posted_at": "2026-12-07T12:30:31.226Z",
+        "username": "Chankss",
+        "model_version_id": null,
+        "model_name": null,
+        "base_model": "Krea 2 Turbo",
+        "stats": {
+          "likes": 90,
+          "hearts": 34,
           "comments": 2
         },
         "meta": {
-          "prompt": "A cinematic realistic oil painting using a refined, controlled dry-brush technique. A single tiny female figure stands alone on a dark, uneven earthy ridge in the lower foreground, dwarfed by a surreal canopy of colossal, towering flowers. \nThe delicate, translucent veins of the giant glowing petals, the soft edges of the flowers as they catch the light, and the small silhouette of the lone woman are captured in razor-sharp focus with delicate, precise brushwork. \nIn contrast, the massive, slender, curving stems reaching upward, the hazy, glowing peach-colored sky, and the deep, shadowy foreground ridge are rendered with bold, sweeping, expressive dry-brush strokes. \nDramatic, cinematic lighting: a warm, ethereal coral and peach light shines from above, creating striking volumetric god rays that filter down through the translucent petals and stems, illuminating the mist and casting the tiny figure and the foreground into deep, rich silhouette shadows. The overall palette consists of soft pink, warm coral, pale lavender, and deep, dark purple.",
-          "negative_prompt": null,
-          "sampler": "Euler_simple",
-          "steps": 9,
+          "prompt": "An anime film still, cel-shaded character against a painterly hand-drawn background, of Mireille, a young woman with dark hair loosely gathered back with soft face-framing strands, warm fair skin, and intricate full-sleeve and full-leg traditional Japanese-style ink tattoos featuring tigers, koi fish, peonies, and swirling dark waves, wearing a simple fitted white cropped t-shirt, resting comfortably on a sunlit bed with golden-cream pillows and her hands behind her head while smiling softly toward the viewer. Seen from a relaxed medium angle. Soft natural daylight from a nearby bedroom window highlights her facial features, crisp white tee, and detailed tattoo linework against a tidy room with a dark bookshelf and bedside lamp. Medium shot with a 35mm feel, shallow depth of field so the bookshelf and wall decor soften into painted bokeh, no text. Palette of ink black, crimson peony, tiger amber, crisp white, and soft daylight cream. Subtle film grain, like an unhurried afternoon at home. kottomari style",
+          "negative_prompt": "Bad anatomy, six fingers, undetailed, ugly, bad, glitches, incomplete, unfinished, muddy, white fur.",
+          "sampler": "euler",
+          "steps": 15,
           "cfg_scale": 1,
-          "seed": 0,
-          "width": 1408,
-          "height": 1792,
+          "seed": 968250356,
+          "width": 1376,
+          "height": 2048,
           "clip_skip": null
         },
-        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/27fb6295-12b4-48ef-96a0-4d7c44ba54b8/original=true/27fb6295-12b4-48ef-96a0-4d7c44ba54b8.jpeg",
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1b5b3c22-cf61-4c27-9340-ac0d73e59538/original=true/1b5b3c22-cf61-4c27-9340-ac0d73e59538.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151434112,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/459f7988-4528-4c17-b503-3576df6db874/original=true/459f7988-4528-4c17-b503-3576df6db874.jpeg",
+        "posted_at": "2026-12-07T20:05:00.000Z",
+        "username": "Eiri17",
+        "model_version_id": null,
+        "model_name": null,
+        "base_model": "Krea 2 Turbo",
+        "stats": {
+          "likes": 89,
+          "hearts": 30,
+          "comments": 1
+        },
+        "meta": {
+          "prompt": "A minimalist and quietly mysterious anime illustration with exceptionally delicate line-work and restrained visual detail.\nAn almost entirely empty midnight-blue space occupies most of the illustration. Along the extreme right edge stands a tall, dark antique wooden doorway decorated with subtle carved ornamental patterns.\nA curious young adult woman cautiously peeks out from behind the doorway. Only her tilted head, a small portion of her shoulder and the delicate fingers gripping the wooden edge are visible. The rest of her body remains completely concealed behind the door.\nShe has extraordinarily long, straight, silky white hair with delicate iridescent pastel gradients of mint green, cyan, pale yellow, lavender and soft pink. Her hair hangs freely downward, forming a luminous waterfall of color against the dark background. She has large crystalline eyes with pink and turquoise iridescent reflections, a small delicate face and a silently curious expression as she looks directly at the viewer.\nHer face is positioned within the rightmost quarter of the image, slightly above the vertical center.\nThe entire left three-quarters of the composition remains empty, filled only with a smooth gradient of deep midnight blue and almost black, with a few barely visible distant stars.\nExtreme asymmetrical composition, generous negative space, soft selective illumination, dark muted surroundings, luminous pastel hair, precise delicate line-art, subtle painterly shading, quiet surrealism, visual simplicity, intimate atmosphere, understated magical realism.",
+          "negative_prompt": "(deformed, distorted, disfigured), poorly drawn, bad anatomy, wrong anatomy, extra limb, missing limb, floating limbs, (mutated hands and fingers:1.4), disconnected limbs, out of frame, out of focus, blurry, low resolution, worse quality, low quality, jpeg artifacts, bad composition, ugly, tiling, texture artifacts, watermark, signature, orange skin, pale skin,",
+          "sampler": "euler",
+          "steps": 8,
+          "cfg_scale": 1,
+          "seed": 443466530,
+          "width": 1376,
+          "height": 2048,
+          "clip_skip": null
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/459f7988-4528-4c17-b503-3576df6db874/original=true/459f7988-4528-4c17-b503-3576df6db874.jpeg",
+        "license": {}
+      },
+      {
+        "is_flux": false,
+        "id": 151440238,
+        "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f5217024-2a83-4cac-b588-6ed90d3c9576/original=true/f5217024-2a83-4cac-b588-6ed90d3c9576.jpeg",
+        "posted_at": "2026-12-07T11:41:22.223Z",
+        "username": "Adel_AI",
+        "model_version_id": null,
+        "model_name": "Kreamania_v9_mxfp8",
+        "base_model": "Krea 2",
+        "stats": {
+          "likes": 92,
+          "hearts": 14,
+          "comments": 0
+        },
+        "meta": {
+          "prompt": "Bradhamel art style. A dramatic twilight landscape with a dirt path winding through tall grass and weeds toward distant power line towers silhouetted against a sky ablaze with deep magenta, crimson, and violet clouds, the horizon glowing with soft orange and pink hues, dark stormy clouds looming overhead, atmospheric mist hovering low over the field, the scene rendered in cinematic realism with high contrast lighting and rich saturated colors, evoking solitude and awe under an electrified sky.",
+          "negative_prompt": "unknown",
+          "sampler": "er_sde_simple",
+          "steps": 10,
+          "cfg_scale": 1,
+          "seed": 2884233654013384,
+          "width": 857,
+          "height": 1530,
+          "clip_skip": null
+        },
+        "civitai_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f5217024-2a83-4cac-b588-6ed90d3c9576/original=true/f5217024-2a83-4cac-b588-6ed90d3c9576.jpeg",
         "license": {}
       }
     ]
